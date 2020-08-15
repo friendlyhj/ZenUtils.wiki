@@ -14,12 +14,12 @@ You'd better import the package to avoid errors and write script easier.
 * Using the `UUID.fromString(String name)` to call a UUID according to String
 * Using the `EntityObj.getUUID()` to get unique ID of entity.
 
-## ZenMethod
+## ZenMethods
 
 * `long getMostSignificantBits()`
 * `long getLeastSignificantBits()`
 * `String asString()`
 
-## ZenOperator
+## ZenOperators
 
-You can use `==` to check if two CrTUUId are equal and use `>`, `<` and other compare operators to compare them.
+You can use `==` to check if two CrTUUID objects are equal and use `>`, `<` and other compare operators to compare them.

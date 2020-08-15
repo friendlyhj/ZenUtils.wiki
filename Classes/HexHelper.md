@@ -8,7 +8,7 @@ You'd better import the package to avoid errors and write script easier.
 
 `import mods.zenutils.HexHelper;`
 
-## ZenMethod
+## ZenMethods
 
 ```zenscript
 // String toHexString(int i)  DEC => HEX

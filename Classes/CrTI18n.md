@@ -8,7 +8,7 @@ It might be required to import the class to avoid errors.
 
 `import mods.zenutils.I18n;`
 
-## ZenMethod
+## ZenMethods
 
 ```zenscript
 import mods.zenutils.I18n;
