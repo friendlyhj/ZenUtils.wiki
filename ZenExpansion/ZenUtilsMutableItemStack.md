@@ -29,8 +29,7 @@ import crafttweaker.player.IPlayer;
 
 val test as Item = VanillaFactory.createItem("test");
 test.onItemUpdate = function(item, world, owner, slot, isSelected) {
-    if (!world.remote && owner instanceof IPlayer) {
-        val player as IPlayer = owner;
+    if (!world.remote) {
         item.setTag({WorldTime : world.time});
     }
 };
