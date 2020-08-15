@@ -9,7 +9,7 @@ As this is a ZenExpansion, you can simply call the methods on any IEntityItem ob
 ## ZenMethods
 
 ```zenscript
-// set entity items' item
+// Set entity items' item
 // entityItemObj.setItem(IItemStack stack);
 entityItemObj.setItem(<item:minecraft:stone> * 24);
 ```

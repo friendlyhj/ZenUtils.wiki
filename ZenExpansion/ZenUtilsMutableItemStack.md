@@ -11,9 +11,9 @@ As this is a ZenExpansion, you can simply call the methods on any IMutableItemSt
 ## ZenMethods
 
 ```zenscript
-// set items' tag
+// Set items' tag
 // mutableItemStackObj.setTag(IData data)
-// IData must be DataMap, otherwise throw IleagalArgumentExpection!
+// Argument must be DataMap, otherwise throw IllegalArgumentException!
 mutableItemStackObj.setTag({Test : "test"});
 
 // set items' tag to empty
