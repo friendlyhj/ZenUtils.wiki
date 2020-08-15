@@ -1,4 +1,4 @@
-# ZenUtilsEntityItem
+# ZenUtilsEMutableItemStack
 
 ZenUtilsEntity is an expansion of [IMutableItemStack](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Vanilla/Types/Item/IMutableItemStack/) (`mods.contenttweaker.MutableItemStack`).
 
