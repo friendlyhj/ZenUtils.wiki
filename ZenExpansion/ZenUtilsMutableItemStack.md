@@ -25,7 +25,6 @@ mutableItemStackObj.setEmptyTag();
 ```zenscript
 import mods.contenttweaker.VanillaFactory;
 import mods.contenttweaker.Item;
-import crafttweaker.player.IPlayer;
 
 val test as Item = VanillaFactory.createItem("test");
 test.onItemUpdate = function(item, world, owner, slot, isSelected) {
