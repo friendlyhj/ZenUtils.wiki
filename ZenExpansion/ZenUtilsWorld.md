@@ -1,4 +1,4 @@
-# ZenUtilsEntityItem
+# ZenUtilsWorld
 
 ZenUtilsPlayer is an expansion of [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld/) (`crafttweaker.player.IWorld`).
 
@@ -8,7 +8,7 @@ As this is a ZenExpansion, you can simply call the methods on any IWorld object,
 
 ## ZenMethods
 
-Warning : If not find player, these methods will return *null*.
+Warning : If not find player, these methods will return **null**.
 
 ```zenscript
 worldObj.getPlayerByName(String name); // return IPlayer

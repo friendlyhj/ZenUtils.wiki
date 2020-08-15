@@ -1,4 +1,4 @@
-# ZenUtilsEntityItem
+# ZenUtilsPlayer
 
 ZenUtilsPlayer is an expansion of [IPlayer](https://docs.blamejared.com/1.12/en/Vanilla/Players/IPlayer/) (`crafttweaker.player.IPlayer`).
 
