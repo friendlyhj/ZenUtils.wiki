@@ -8,12 +8,6 @@ As this is a ZenExpansion, you can simply call the methods on any IEntity object
 
 ## ZenMethods
 
-* void setMotionX(IEntity entity, double value)
-* void setMotionY(IEntity entity, double value)
-* void setMotionZ(IEntity entity, double value)
-* void setMotionVector(IEntity entity, [IVector3d](https://docs.blamejared.com/1.12/en/Vanilla/World/IVector3d/) vector)
-* UUID getUUID(IEntity entity)
-
 ```zenscript
 // set entities' motion
 // entityObj.setMotionX(double value);

@@ -1,5 +1,10 @@
 [Home](https://github.com/friendlyhj/ZenUtils/wiki)
 
-### Expand ZenClass
+### ZenExpansion
 
-* [ZenUtilesEntity](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntity)
+* [ZenUtilsEntity](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntity)
+* [ZenUtilsEntityItem](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntityItem)
+
+<!-- ### Classes
+
+### Custom Command -->
