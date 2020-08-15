@@ -8,6 +8,11 @@
 * [ZenUtilsPlayer](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsPlayer)
 * [ZenUtilsWorld](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsWorld)
 
-<!-- ### Classes
+### Classes
 
-### Custom Command -->
+* [CrTI18n](https://github.com/friendlyhj/ZenUtils/wiki/CrTI18n)
+* [CrTUUID](https://github.com/friendlyhj/ZenUtils/wiki/CrTUUID)
+* [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
+* [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
+
+<!-- ### Custom Command -->

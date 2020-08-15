@@ -1,0 +1,21 @@
+# CrTI18n
+
+`CrTI18n` exposes `net.minecraft.client.resources.I18n` Java Class to ZenScript.
+
+## importing the package
+
+It might be required to import the class to avoid errors.
+
+`import mods.zenutils.I18n;`
+
+## ZenMethod
+
+```zenscript
+import mods.zenutils.I18n;
+
+// check if have specific key.
+I18n.hasKey(String key);
+
+// Translates the given string and then formats it. Equivilant to String.format(translate(key), parameters).
+I18n.format(String format, Strings... args);
+```
