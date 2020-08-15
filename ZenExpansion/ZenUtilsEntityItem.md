@@ -1,6 +1,6 @@
 # ZenUtilsEntityItem
 
-ZenUtilsEntity is an expansion of [IEntityItem](https://docs.blamejared.com/1.12/en/Vanilla/Entities/IEntityItem/) (`crafttweaker.entity.IEntity`).
+ZenUtilsEntity is an expansion of [IEntityItem](https://docs.blamejared.com/1.12/en/Vanilla/Entities/IEntityItem/) (`crafttweaker.entity.IEntityItem`).
 
 ## Calling the methods
 
