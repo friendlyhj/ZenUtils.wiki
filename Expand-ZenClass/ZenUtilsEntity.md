@@ -15,7 +15,7 @@ As this is a ZenExpansion, you can simply call the methods on any IEntity object
 * UUID getUUID(IEntity entity)
 
 ```zenscript
-// set entities` motion
+// set entities' motion
 // entityObj.setMotionX(double value);
 // entityObj.setMotionY(double value);
 // entityObj.setMotionZ(double value);
