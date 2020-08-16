@@ -20,7 +20,7 @@ List<IEntity> getEntityList(IServer server, ZenUtilsCommandSender sender, String
 
 ## Notify Wrong Usage
 
-The method throws WrongUsageException internally, so call it will stop command from executing.
+The method throws WrongUsageException internally, so calling it will stop command from executing.
 
 ```java
 void notifyWrongUsage(String unlocalizedName);
