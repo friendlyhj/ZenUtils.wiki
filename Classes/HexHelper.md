@@ -2,7 +2,7 @@
 
 HexHelper can interconvert of hexadecimal strings and decimal integers
 
-## importing the package
+## Importing the package
 
 You'd better import the package to avoid errors and write script easier.
 

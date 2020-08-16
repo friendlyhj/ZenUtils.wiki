@@ -2,7 +2,7 @@
 
 `CrTI18n` exposes `net.minecraft.client.resources.I18n` Java Class to ZenScript.
 
-## importing the package
+## Importing the package
 
 It might be required to import the class to avoid errors.
 

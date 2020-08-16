@@ -15,4 +15,10 @@
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
 
-<!-- ### Custom Command -->
+### Custom Command
+
+* [ZenCommand](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommand)
+* [ZenUtilsCommandSender](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsCommandSender)
+* [IGetCommandUsage](https://github.com/friendlyhj/ZenUtils/wiki/IGetCommandUsage)
+* [ICommandExecute](https://github.com/friendlyhj/ZenUtils/wiki/ICommandExecute)
+* [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUtils)

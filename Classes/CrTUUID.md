@@ -2,7 +2,7 @@
 
 `CrTUUID` exposes `java.util.UUID` Java Class to ZenScript.
 
-## importing the package
+## Importing the package
 
 You'd better import the package to avoid errors and write script easier.
 
