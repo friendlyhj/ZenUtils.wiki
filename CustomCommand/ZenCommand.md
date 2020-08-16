@@ -54,7 +54,7 @@ statusMessage.execute = function(command, server, sender, args) {
     } else if (args.length == 2) {
         CommandUtils.getPlayer(server, sender, args[0]).sendStatusMessage(args[1], true);
     // the length of command arguments is wrong
-    // notify command sender wrong using and the true usage.
+    // notify command sender wrong using and the proper usage.
     } else {
         CommandUtils.notifyWrongUsage(command, sender);
     }
