@@ -27,7 +27,7 @@ First, you should set `getCommandUsage` ZenProperity, of which type is [IGetComm
 
 Second, you should set `execute` ZenProperity, of which type is [ICommandExecute](https://github.com/friendlyhj/ZenUtils/wiki/ICommandExecute), to define how the command executes.
 
-Optionally, you can set `requiredPermissionLevel` ZenProperity, of which type is int, to set the permission level to execute the command. The default value is 4 (meaning OP).
+Optionally, you can set `requiredPermissionLevel` ZenProperity, of which type is int, to set the permission level to execute the command. The default value is 4.
 
 Last and the most important, call `register` method to register the command in the game, otherwise nothing will happen!
 
