@@ -29,6 +29,8 @@ Second, you should set `execute` ZenProperity, of which type is [ICommandExecute
 
 Optionally, you can set `requiredPermissionLevel` ZenProperity, of which type is int, to set the permission level to execute the command. The default value is 4.
 
+Optionally, you can set `tabCompletion` ZenProperity, of which type is [TabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletion), to define the command's tab completion.
+
 Last and the most important, call `register` method to register the command in the game, otherwise nothing will happen!
 
 You can use [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUtils) in you command writing.
@@ -38,12 +40,14 @@ You can use [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUt
 ```zenscript
 import mods.zenutils.command.ZenCommand;
 import mods.zenutils.command.CommandUtils;
+import mods.zenutils.command.TabCompletion;
 
 val statusMessage as ZenCommand = ZenCommand.create("statusmessage");
 statusMessage.getCommandUsage = function(sender) {
     return "commands.statusmessage.usage"; // return localization key
 };
 statusMessage.requiredPermissionLevel = 0; // require no permission, everyone can execute the command.
+statusMessage.tabCompletion = TabCompletion.create(["player"]);
 statusMessage.execute = function(command, server, sender, args) {
     // the length of command arguments is 1 (for example, /statusmessage hello)
     // Send a status message to player that executes the message

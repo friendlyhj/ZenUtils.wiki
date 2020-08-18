@@ -21,4 +21,5 @@
 * [ZenUtilsCommandSender](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsCommandSender)
 * [IGetCommandUsage](https://github.com/friendlyhj/ZenUtils/wiki/IGetCommandUsage)
 * [ICommandExecute](https://github.com/friendlyhj/ZenUtils/wiki/ICommandExecute)
+* [TabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletion)
 * [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUtils)

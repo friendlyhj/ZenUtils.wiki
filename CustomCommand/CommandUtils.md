@@ -16,6 +16,8 @@ IPlayer getPlayer(IServer server, ZenUtilsCommandSender sender, String target);
 List<IPlayer> getPlayers(IServer server, ZenUtilsCommandSender sender, String target);
 IEntity getEntity(IServer server, ZenUtilsCommandSender sender, String target);
 List<IEntity> getEntityList(IServer server, ZenUtilsCommandSender sender, String target);
+IItemDefinition getItemByText(ZenUtilsCommandSender sender, String id)
+IBlockDefinition getBlockByText(ZenUtilsCommandSender sender, String id)
 ```
 
 ## Notify Wrong Usage
@@ -24,5 +26,6 @@ The method throws WrongUsageException internally, so calling it will stop comman
 
 ```java
 void notifyWrongUsage(String unlocalizedName);
+void notifyWrongUsage(String unlocalizedName, String... replacements)
 void notifyWrongUsage(ZenCommand command, ZenUtilsCommandSender sender); // call ZenCommand::getCommandUsage function internally
 ```
