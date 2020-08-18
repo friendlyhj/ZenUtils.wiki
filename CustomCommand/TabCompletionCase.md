@@ -17,6 +17,8 @@ TabCompletionCase.add("test", ["abc", "def", "ghi"]);
 
 ## In actual compat
 
+The example script need [GameStage](https://www.curseforge.com/minecraft/mc-mods/game-stages) to run.
+
 ```zenscript
 import mods.zenutils.command.ZenCommand;
 import mods.zenutils.command.CommandUtils;
