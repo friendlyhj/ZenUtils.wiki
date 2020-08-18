@@ -1,6 +1,6 @@
 # ZenUtils Wiki
 
-[Home](https://github.com/friendlyhj/ZenUtils/wiki)
+* [Home](https://github.com/friendlyhj/ZenUtils/wiki)
 
 ## ZenExpansions
 
