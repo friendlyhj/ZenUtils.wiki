@@ -20,6 +20,7 @@
 ## Custom Command
 
 * [ZenCommand](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommand)
+* [ZenCommandTree](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommandTree)
 * [ZenUtilsCommandSender](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsCommandSender)
 * [IGetCommandUsage](https://github.com/friendlyhj/ZenUtils/wiki/IGetCommandUsage)
 * [ICommandExecute](https://github.com/friendlyhj/ZenUtils/wiki/ICommandExecute)
