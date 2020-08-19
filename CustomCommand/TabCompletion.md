@@ -25,7 +25,7 @@ Below there is all members you can use. If you want more, see [TabCompletionCase
 * empty: Empty List
 * item: All items in the game
 * block: All blocks in the game
-* player: All online player in the server
+* player: All online players in the server
 * potion: All potions in the game
 * x: the target position's X coordinate
 * y: the target position's Y coordinate
