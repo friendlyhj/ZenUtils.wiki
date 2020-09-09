@@ -27,3 +27,8 @@
 * [TabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletion)
 * [TabCompletionCase](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletionCase)
 * [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUtils)
+
+## Others
+
+* [EnergyItem](https://github.com/friendlyhj/ZenUtils/wiki/EnergyItem)
+* [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
