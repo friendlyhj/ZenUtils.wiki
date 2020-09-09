@@ -9,7 +9,7 @@ ZenUtils add two global function to zenscript.
 
 ```zenscript
 print(typeof(<ore:ingotIron>));
-print(toString((<ore:ingotIron>));
+print(toString(<ore:ingotIron>);
 ```
 
 It will print:
