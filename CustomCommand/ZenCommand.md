@@ -40,14 +40,14 @@ You can use [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUt
 ```zenscript
 import mods.zenutils.command.ZenCommand;
 import mods.zenutils.command.CommandUtils;
-import mods.zenutils.command.TabCompletion;
+import mods.zenutils.command.IGetTabCompletion;
 
 val statusMessage as ZenCommand = ZenCommand.create("statusmessage");
 statusMessage.getCommandUsage = function(sender) {
     return "commands.statusmessage.usage"; // return localization key
 };
 statusMessage.requiredPermissionLevel = 0; // require no permission, everyone can execute the command.
-statusMessage.tabCompletion = TabCompletion.create(["player"]);
+statusMessage.tabCompletion = [IGetTabCompletion.player()];
 statusMessage.execute = function(command, server, sender, args) {
     // the length of command arguments is 1 (for example, /statusmessage hello)
     // Send a status message to player that executes the message

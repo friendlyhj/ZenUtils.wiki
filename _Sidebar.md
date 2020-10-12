@@ -14,6 +14,7 @@
 
 * [CrTI18n](https://github.com/friendlyhj/ZenUtils/wiki/CrTI18n)
 * [CrTUUID](https://github.com/friendlyhj/ZenUtils/wiki/CrTUUID)
+* [StringList](https://github.com/friendlyhj/ZenUtils/wiki/StringList)
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
 
@@ -24,11 +25,16 @@
 * [ZenUtilsCommandSender](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsCommandSender)
 * [IGetCommandUsage](https://github.com/friendlyhj/ZenUtils/wiki/IGetCommandUsage)
 * [ICommandExecute](https://github.com/friendlyhj/ZenUtils/wiki/ICommandExecute)
-* [TabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletion)
-* [TabCompletionCase](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletionCase)
+* [IGetTabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/IGetTabCompletion)
 * [CommandUtils](https://github.com/friendlyhj/ZenUtils/wiki/CommandUtils)
+
+## CoT Expansion
+
+* [ExpandVanillaFactory](https://github.com/friendlyhj/ZenUtils/wiki/ExpandVanillaFactory)
+* [ExpandItem](https://github.com/friendlyhj/ZenUtils/wiki/ExpandItem)
+* [ExpandBlock](https://github.com/friendlyhj/ZenUtils/wiki/ExpandBlock)
+* [EnergyItem](https://github.com/friendlyhj/ZenUtils/wiki/EnergyItem)
 
 ## Others
 
-* [EnergyItem](https://github.com/friendlyhj/ZenUtils/wiki/EnergyItem)
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)

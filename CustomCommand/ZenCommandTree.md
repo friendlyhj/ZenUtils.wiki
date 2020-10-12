@@ -36,7 +36,7 @@ You need to call `register` method to register it, otherwise nothing will happen
 ```zenscript
 import mods.zenutils.command.ZenCommand;
 import mods.zenutils.command.CommandUtils;
-import mods.zenutils.command.TabCompletion;
+import mods.zenutils.command.IGetTabCompletion;
 import mods.zenutils.command.ZenCommandTree;
 
 val statusMessage as ZenCommand = ZenCommand.create("statusmessage");
@@ -44,7 +44,7 @@ statusMessage.getCommandUsage = function(sender) {
     return "commands.statusmessage.usage";
 };
 statusMessage.requiredPermissionLevel = 2;
-statusMessage.tabCompletion = TabCompletion.create(["player"]);
+statusMessage.tabCompletion = [IGetTabCompletion.player()];
 statusMessage.execute = function(command, server, sender, args) {
     if (args.length == 1) {
         CommandUtils.getCommandSenderAsPlayer(sender).sendStatusMessage(args[0], true);
