@@ -38,7 +38,6 @@ val l as StringList = StringList.empty();
 l.add("41");
 l.add(6);
 l.add(<ore:ingotIron>);
-print(toString(l));
 
 for s in l {
     print(s);
