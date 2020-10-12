@@ -15,5 +15,5 @@ You'd better import the package to avoid errors and write script easier.
 // int toDecInteger(String Hex) HEX => DEC
 
 HexHelper.toDecInteger("ABCDEF"); // return 11259375
-HexHelper.toHexString("114514"); // return "1bf52"
+HexHelper.toHexString(114514); // return "1bf52"
 ```
