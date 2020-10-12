@@ -6,7 +6,7 @@ ZenUtils allow ContentTweaker to add item with RF!
 
 You'd better import the package to avoid errors and write script easier.
 
-`import mods.zenutils.EnergyItem;`
+`import mods.zenutils.cotx.EnergyItem;`
 
 ## Creating an instance
 
@@ -16,7 +16,7 @@ You can simply use VanillaFactory.
 
 ## Expansion
 
-EnergyItem extends [ItemRepresentation](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Vanilla/Creatable_Content/Item/). That means all Methods and ZenProperties that are available for Items are also available for energy items!
+EnergyItem extends [ExpandItem](https://github.com/friendlyhj/ZenUtils/wiki/ExpandItem). That means all Methods and ZenProperties that are available for Items are also available for energy items!
 
 ## ZenProperties
 
