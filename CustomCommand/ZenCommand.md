@@ -29,7 +29,7 @@ Second, you should set `execute` ZenProperity, of which type is [ICommandExecute
 
 Optionally, you can set `requiredPermissionLevel` ZenProperity, of which type is int, to set the permission level to execute the command. The default value is 4.
 
-Optionally, you can set `tabCompletion` ZenProperity, of which type is [TabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/TabCompletion), to define the command's tab completion.
+Optionally, you can set `tabCompletion` ZenProperity, of which type is [IGetTabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/IGetTabCompletion) array, to define the command's tab completion.
 
 Last and the most important, call `register` method to register the command in the game, otherwise nothing will happen!
 
