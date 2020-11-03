@@ -16,4 +16,6 @@ worldObj.getPlayerByUUID(CrTUUID uuid); // return IPlayer
 worldObj.getAllPlayers(); // return List<IPlayer>
 worldObj.getClosestPlayerToEntity(IEntity iEntity, double distance, boolean spectator); // return IPlayer
 worldObj.getClosestPlayer(IWorld iWorld, double posX, double posY, double posZ, double distance, boolean spectator); // return IPlayer
+worldObj.getEntities(); // return List<IEntity>
+worldObj.getEntityItems(); // return List<IEntityItem>
 ```
