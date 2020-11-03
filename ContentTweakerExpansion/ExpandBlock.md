@@ -14,7 +14,7 @@ ExpandBlock adds some function that CoT forgets to support.
 
 ## Expansion
 
-EnergyItem extends [BlockRepresentation](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Vanilla/Creatable_Content/Block/). That means all Methods and ZenProperties that are available for Blocks are also available for ExpandBlocks!
+ExpandBlock extends [BlockRepresentation](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Vanilla/Creatable_Content/Block/). That means all Methods and ZenProperties that are available for Blocks are also available for ExpandBlocks!
 
 ## Linked Functions
 

@@ -14,7 +14,7 @@ ExpandItem adds some function that CoT forgets to support.
 
 ## Expansion
 
-EnergyItem extends [ItemRepresentation](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Vanilla/Creatable_Content/Item/). That means all Methods and ZenProperties that are available for Items are also available for expand items!
+ExpandItem extends [ItemRepresentation](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Vanilla/Creatable_Content/Item/). That means all Methods and ZenProperties that are available for Items are also available for expand items!
 
 ## Linked Functions
 
