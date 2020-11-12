@@ -29,7 +29,7 @@ Second, you should set `execute` ZenProperity, of which type is [ICommandExecute
 
 Optionally, you can set `requiredPermissionLevel` ZenProperity, of which type is int, to set the permission level to execute the command. The default value is 4.
 
-Optionally, you can set `tabCompletion` ZenProperity, of which type is [IGetTabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/IGetTabCompletion) array, to define the command's tab completion.
+Optionally, you can set `tabCompletionGetters` ZenProperity, of which type is [IGetTabCompletion](https://github.com/friendlyhj/ZenUtils/wiki/IGetTabCompletion) array, to define the command's tab completion.
 
 Last and the most important, call `register` method to register the command in the game, otherwise nothing will happen!
 
@@ -47,7 +47,7 @@ statusMessage.getCommandUsage = function(sender) {
     return "commands.statusmessage.usage"; // return localization key
 };
 statusMessage.requiredPermissionLevel = 0; // require no permission, everyone can execute the command.
-statusMessage.tabCompletion = [IGetTabCompletion.player()];
+statusMessage.tabCompletionGetters = [IGetTabCompletion.player()];
 statusMessage.execute = function(command, server, sender, args) {
     // the length of command arguments is 1 (for example, /statusmessage hello)
     // Send a status message to player that executes the message
