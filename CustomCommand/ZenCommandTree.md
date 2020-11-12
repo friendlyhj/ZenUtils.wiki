@@ -44,7 +44,7 @@ statusMessage.getCommandUsage = function(sender) {
     return "commands.statusmessage.usage";
 };
 statusMessage.requiredPermissionLevel = 2;
-statusMessage.tabCompletion = [IGetTabCompletion.player()];
+statusMessage.tabCompletionGetters = [IGetTabCompletion.player()];
 statusMessage.execute = function(command, server, sender, args) {
     if (args.length == 1) {
         CommandUtils.getCommandSenderAsPlayer(sender).sendStatusMessage(args[0], true);
