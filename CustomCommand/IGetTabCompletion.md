@@ -60,7 +60,7 @@ addGameStage.getCommandUsage = function(sender) {
     return "commands.addstage.usage";
 };
 addGameStage.requiredPermissionLevel = 3;
-addGameStage.tabCompletion = TabCompletion.create([IGetTabCompletion.player(), stageGetter]);
+addGameStage.tabCompletionGetters = TabCompletion.create([IGetTabCompletion.player(), stageGetter]);
 addGameStage.execute = function(command, server, sender, args) {
     if (args.length == 2) {
         CommandUtils.getPlayer(server, sender, args[0]).addGameStage(args[1]);
