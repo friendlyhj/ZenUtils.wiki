@@ -11,6 +11,7 @@ ExpandBlock adds some function that CoT forgets to support.
 * IBlockActivated onBlockActivated (default null)
 * IEntityWalk onEntityWalk (default null)
 * IEntityCollided onEntityCollidedWithBlock (default null)
+* [TileEntity](https://github.com/friendlyhj/ZenUtils/wiki/TileEntity) tileEntity (default null)
 
 ## Expansion
 

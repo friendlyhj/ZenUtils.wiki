@@ -8,6 +8,7 @@ ExpandVanillaFactory is a ZenExpansion of [VanillaFactory](https://docs.blamejar
 VanillaFactory.createEnergyItem(String unlocalizedName, int capacity, int maxReceive, int maxExtract);
 VanillaFactory.createExpandBlock(String unlocalizedName, IBlockMaterialDefinition blockMaterial);
 VanillaFactory.createExpandItem(String unlocalizedName);
+VanillaFactory.createActualTileEntity(int id);
 ```
 
-They return a new EnergyItem, ExpandBlock, ExpandItem instance.
+They return a new EnergyItem, ExpandBlock, ExpandItem, TileEntity instance.
