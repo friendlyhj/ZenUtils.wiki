@@ -40,8 +40,6 @@ import mods.zenutils.command.CommandUtils;
 import mods.zenutils.command.IGetTabCompletion;
 import mods.zenutils.StringList;
 
-TabCompletionCase.add("stage", ["one", "two", "three", "four", "five", "six", "alpha", "beta"]);
-
 val stageGetter as IGetTabCompletion = function(server, sender, pos) {
     return StringList.create([
         "one",
