@@ -10,9 +10,6 @@ As this is a ZenExpansion, you can simply call the methods on any IEntity object
 
 ```zenscript
 // Set entities' motion
-// entityObj.setMotionX(double value);
-// entityObj.setMotionY(double value);
-// entityObj.setMotionZ(double value);
 // entityObj.setMotionVector(IVector3d vector);
 // They all return nothing.
 entityObj.setMotionX(0.5);
@@ -20,5 +17,5 @@ entityObj.setMotionVector(crafttweaker.world.IVector3d.create(0.5D, 1.0D, 0.5D))
 
 // Get entities' unique ID
 // Will return CrTUUID object.
-entityObj.getUUID();
+entityObj.getUUIDObject();
 ```
