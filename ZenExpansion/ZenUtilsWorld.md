@@ -19,7 +19,7 @@ worldObj.getClosestPlayer(IWorld iWorld, double posX, double posY, double posZ, 
 worldObj.getEntities(); // return List<IEntity>
 worldObj.getEntityItems(); // return List<IEntityItem>
 
-@since 1.4.4
+// @since 1.4.4
 // get/set/update custom world saved data
 // different dimesion has different data
 worldObj.getCustomWorldData(); // return IData, @Nonnull
