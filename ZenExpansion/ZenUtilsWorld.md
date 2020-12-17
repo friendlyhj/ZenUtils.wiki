@@ -29,7 +29,7 @@ worldObj.updateCustomWorldData(IData data); // return nothing
 // get/set/update custom chunk saved data
 // the IBlockPos argument is to get chunk it is in
 // you will get data in the chunk, not on the block pos
-worldObj.getCustomWorldData(IBlockPos posToGetChunk); // return IData, @Nonnull
-worldObj.setCustomWorldData(IData data, IBlockPos posToGetChunk); // return nothing
-worldObj.updateCustomWorldData(IData data, IBlockPos posToGetchunk); // return nothing
+worldObj.getCustomChunkData(IBlockPos posToGetChunk); // return IData, @Nonnull
+worldObj.setCustomChunkData(IData data, IBlockPos posToGetChunk); // return nothing
+worldObj.updateCustomChunkData(IData data, IBlockPos posToGetchunk); // return nothing
 ```
