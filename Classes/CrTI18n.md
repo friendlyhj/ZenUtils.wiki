@@ -17,7 +17,7 @@ import mods.zenutils.I18n;
 I18n.hasKey(String key);
 
 // Translates the given string and then formats it. Equivilant to String.format(translate(key), parameters).
-I18n.format(String format, Strings... args);
+I18n.format(String format, Object... args);
 
 // Equivilant to game.localize
 I18n.format(String key);
