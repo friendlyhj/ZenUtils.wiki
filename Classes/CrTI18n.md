@@ -1,6 +1,6 @@
 # CrTI18n
 
-`CrTI18n` exposes `net.minecraft.client.resources.I18n` Java Class to ZenScript.
+`CrTI18n` exposes `net.minecraft.util.text.translation` Java Class to ZenScript.
 
 ## Importing the package
 
@@ -18,4 +18,7 @@ I18n.hasKey(String key);
 
 // Translates the given string and then formats it. Equivilant to String.format(translate(key), parameters).
 I18n.format(String format, Strings... args);
+
+// Equivilant to game.localize
+I18n.format(String key);
 ```
