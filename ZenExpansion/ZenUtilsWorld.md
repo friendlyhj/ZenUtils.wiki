@@ -1,6 +1,6 @@
 # ZenUtilsWorld
 
-ZenUtilsPlayer is an expansion of [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld/) (`crafttweaker.player.IWorld`).
+ZenUtilsWorld is an expansion of [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld/) (`crafttweaker.player.IWorld`).
 
 ## Calling the methods
 
