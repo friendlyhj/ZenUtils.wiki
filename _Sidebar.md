@@ -39,3 +39,4 @@
 ## Others
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
+* [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
