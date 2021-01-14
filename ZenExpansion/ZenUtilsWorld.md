@@ -34,5 +34,5 @@ worldObj.setCustomChunkData(IData data, IBlockPos posToGetChunk); // return noth
 worldObj.updateCustomChunkData(IData data, IBlockPos posToGetchunk); // return nothing
 
 // @since 1.5.2
-worldObj.destroyBlock(IBlockPos pos, boolean dropBlock);
+worldObj.destroyBlock(IBlockPos pos, bool dropBlock);
 ```
