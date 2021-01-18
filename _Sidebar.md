@@ -44,6 +44,7 @@
 * [Task](https://github.com/friendlyhj/ZenUtils/wiki/Task)
 * [Reward](https://github.com/friendlyhj/ZenUtils/wiki/Reward)
 * [FTBQEventManager](https://github.com/friendlyhj/ZenUtils/wiki/FTBQEventManager)
+* [ObjectCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/ObjectCompletedEvent)
 * [ChapterCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/ChapterCompletedEvent)
 * [QuestCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/QuestCompletedEvent)
 * [TaskCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/TaskCompletedEvent)
