@@ -19,7 +19,7 @@ ChapterCompletedEvent extends IEventCancelable. That means all Methods and ZenGe
 | task         |              | Task         |                                                      |
 |              | checker      | ITaskChecker |                                                      |
 | checkTimer   | checkTimer   | int          | how many ticks is the checker function is called     |
-| maxProgress  | maxProgress  | long         | Max progress of this task                            |
+| maxProgress  | maxProgress  | int         | Max progress of this task                            |
 | enableButton | enableButton | bool         | Enable checking on button click                      |
 
 ## ITaskChecker
@@ -33,6 +33,6 @@ ChapterCompletedEvent extends IEventCancelable. That means all Methods and ZenGe
 This is a function with the following parameters (in this order).
 
 * [IPlayer](https://docs.blamejared.com/1.12/en/Vanilla/Players/IPlayer/) player
-* long currentProgress -> the current progress of the task
+int currentProgress -> the current progress of the task
 
-the function needs return a long representing the new progress of the task. If the new progress is equal to or bigger than maxProgress of task, the task is complete.
+the function needs return a int representing the new progress of the task. If the new progress is equal to or bigger than maxProgress of task, the task is complete.
