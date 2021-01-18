@@ -30,7 +30,7 @@ ChapterCompletedEvent extends IEventCancelable. That means all Methods and ZenGe
 
 ### Usage
 
-The function with the following parameters (in this order) will be called every tick.
+This is a function with the following parameters (in this order).
 
 * [IPlayer](https://docs.blamejared.com/1.12/en/Vanilla/Players/IPlayer/) player
 * long currentProgress -> the current progress of the task
