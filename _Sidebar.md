@@ -49,6 +49,8 @@
 * [QuestCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/QuestCompletedEvent)
 * [TaskCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/TaskCompletedEvent)
 * [TaskStartedEvent](https://github.com/friendlyhj/ZenUtils/wiki/TaskStartedEvent)
+* [CustomRewardEvent](https://github.com/friendlyhj/ZenUtils/wiki/CustomRewardEvent)
+* [CustomTaskEvent](https://github.com/friendlyhj/ZenUtils/wiki/CustomTaskEvent)
 
 ## Others
 

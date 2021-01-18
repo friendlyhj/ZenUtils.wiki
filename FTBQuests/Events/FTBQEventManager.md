@@ -10,6 +10,8 @@ FTBQEventManager is a ZenExpansion of [IEventManager](https://docs.blamejared.co
 | onQuestCompleted       | `mods.zenutils.ftbq.QuestCompletedEvent`      |
 | onChapterCompleted     | `mods.zenutils.ftbq.ChapterCompletedEvent`    |
 | onTaskStarted          | `mods.zenutils.ftbq.TaskStartedEvent`         |
+| onCustomReward         | `mods.zenutils.ftbq.CustomRewardEvent`        |
+| onCustomTask           | `mods.zenutils.ftbq.CustomTaskEvent`          |
 
 ## Clear All FTBQ Events
 
