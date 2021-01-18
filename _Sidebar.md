@@ -36,6 +36,19 @@
 * [TileEntity](https://github.com/friendlyhj/ZenUtils/wiki/TileEntity)
 * [TileEntityInGame](https://github.com/friendlyhj/ZenUtils/wiki/TileEntityInGame)
 
+## FTB Quests Events
+
+* [QuestObjectBase](https://github.com/friendlyhj/ZenUtils/wiki/QuestObjectBase)
+* [Chapter](https://github.com/friendlyhj/ZenUtils/wiki/Chapter)
+* [Quest](https://github.com/friendlyhj/ZenUtils/wiki/Quest)
+* [Task](https://github.com/friendlyhj/ZenUtils/wiki/Task)
+* [Reward](https://github.com/friendlyhj/ZenUtils/wiki/Reward)
+* [FTBQEventManager](https://github.com/friendlyhj/ZenUtils/wiki/FTBQEventManager)
+* [ChapterCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/ChapterCompletedEvent)
+* [QuestCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/QuestCompletedEvent)
+* [TaskCompletedEvent](https://github.com/friendlyhj/ZenUtils/wiki/TaskCompletedEvent)
+* [TaskStartedEvent](https://github.com/friendlyhj/ZenUtils/wiki/TaskStartedEvent)
+
 ## Others
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
