@@ -19,8 +19,8 @@ ChapterCompletedEvent extends IEventCancelable. That means all Methods and ZenGe
 | task         |              | Task         |                                                      |
 |              | checker      | ITaskChecker |                                                      |
 | checkTimer   | checkTimer   | int          | how many ticks is the checker function is called     |
-| maxProgress  | maxProgress  | long         | Enable checking on button click                      |
-| enableButton | enableButton | bool         | Max progress of this task                            |
+| maxProgress  | maxProgress  | long         | Max progress of this task                            |
+| enableButton | enableButton | bool         | Enable checking on button click                      |
 
 ## ITaskChecker
 
