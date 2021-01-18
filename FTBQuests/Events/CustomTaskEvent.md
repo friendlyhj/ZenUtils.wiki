@@ -35,4 +35,4 @@ This is a function with the following parameters (in this order).
 * [IPlayer](https://docs.blamejared.com/1.12/en/Vanilla/Players/IPlayer/) player
 * int currentProgress -> the current progress of the task
 
-the function needs return a int representing the new progress of the task. If the new progress is equal to or bigger than maxProgress of task, the task is complete.
+the function needs return an int representing the new progress of the task. If the new progress is equal to or bigger than maxProgress of task, the task is complete.
