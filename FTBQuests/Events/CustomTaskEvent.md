@@ -19,7 +19,7 @@ ChapterCompletedEvent extends IEventCancelable. That means all Methods and ZenGe
 | task         |              | Task         |                                                      |
 |              | checker      | ITaskChecker |                                                      |
 | checkTimer   | checkTimer   | int          | how many ticks is the checker function is called     |
-| maxProgress  | maxProgress  | int         | Max progress of this task                            |
+| maxProgress  | maxProgress  | int          | Max progress of this task                            |
 | enableButton | enableButton | bool         | Enable checking on button click                      |
 
 ## ITaskChecker
@@ -36,3 +36,38 @@ This is a function with the following parameters (in this order).
 * int currentProgress -> the current progress of the task
 
 the function needs return an int representing the new progress of the task. If the new progress is equal to or bigger than maxProgress of task, the task is complete.
+
+## Example
+
+Besides the script, you need to add a task with tag `test`.
+
+```zenscript
+import mods.zenutils.ftbq.CustomTaskEvent;
+import crafttweaker.event.PlayerLoggedInEvent;
+import crafttweaker.player.IPlayer;
+
+events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
+    val player as IPlayer = event.player;
+    if (player.world.remote) return;
+    var n as int = 0;
+    if (player.data has "PlayerPersisted" && player.data.PlayerPersisted has "LoggedInCount") {
+        n = player.data.PlayerPersisted.LoggedInCount.asInt();
+    }
+    player.update({PlayerPersisted: {LoggedInCount: n + 1}});
+});
+
+events.onCustomTask(function(event as CustomTaskEvent) {
+    if (event.task.hasTag("test")) {
+        event.maxProgress = 10;
+        event.checkTimer = 100;
+        event.enableButton = false;
+        event.checker = function(player, currentProgress) {
+            if (player.data has "PlayerPersisted" && player.data.PlayerPersisted has "LoggedInCount") {
+                return player.data.PlayerPersisted.LoggedInCount.asInt();
+            } else {
+                return 0;
+            }
+        };
+    }
+});
+```
