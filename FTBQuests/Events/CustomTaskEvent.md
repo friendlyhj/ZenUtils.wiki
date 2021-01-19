@@ -39,7 +39,7 @@ the function needs return an int representing the new progress of the task. If t
 
 ## Example
 
-Besides the script, you need to add a task with tag `test`.
+Besides the script, you need to add a custom task with a tag named `test`.
 
 ```zenscript
 import mods.zenutils.ftbq.CustomTaskEvent;
