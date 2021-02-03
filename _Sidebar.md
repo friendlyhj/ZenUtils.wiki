@@ -13,6 +13,7 @@
 
 * [CrTI18n](https://github.com/friendlyhj/ZenUtils/wiki/CrTI18n)
 * [CrTUUID](https://github.com/friendlyhj/ZenUtils/wiki/CrTUUID)
+* [CrTItemHandler](https://github.com/friendlyhj/ZenUtils/wiki/CrTItemHandler)
 * [StringList](https://github.com/friendlyhj/ZenUtils/wiki/StringList)
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
@@ -56,3 +57,4 @@
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
 * [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
+* [NoFixRecipeBookPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/NoFixRecipeBookPreprocessor)
