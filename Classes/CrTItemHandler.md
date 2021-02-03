@@ -12,7 +12,7 @@ You'd better import the package to avoid errors and write script easier.
 
 ## Getting an instance
 
-* `world.getItemHandler(IBlockPos pos, @Optional IFacing facing) get item handler from Tile entity's container.
+* `world.getItemHandler(IBlockPos pos, @Optional IFacing facing)` get item handler from Tile entity's container.
 * `player.getPlayerInventoryItemHandler()` get item handler represents player's inventory.
 
 ## ZenGetters
