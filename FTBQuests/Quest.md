@@ -14,6 +14,7 @@ Quest extends QuestObjectBase. That means all Methods and ZenGetters that are av
 
 | Name              | Type                    |
 |-------------------|------------------------ |
+| canRepeat         | bool                    |
 | chapter           | Chapter                 |
 | x                 | double                  |
 | y                 | double                  |
