@@ -13,7 +13,7 @@ DelayManager allows you to run some code some ticks later.
 ```zenscript
 // mods.zenutils.DelayManager.addDelayWork(DelayRunnable runnable, @Optional(valueLong = 1L) long delay);
 import crafttweaker.event.PlayerLoggedInEvent;
-import mods.zenutils.DelayManger;
+import mods.zenutils.DelayManager;
 
 
 events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
