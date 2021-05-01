@@ -56,6 +56,7 @@
 ## Others
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
+* [ReloadEvents](https://github.com/friendlyhj/ZenUtils/wiki/ReloadEvents)
 * [DelayManager](https://github.com/friendlyhj/ZenUtils/wiki/DelayManager)
 * [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
 * [NoFixRecipeBookPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/NoFixRecipeBookPreprocessor)

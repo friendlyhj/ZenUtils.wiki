@@ -1,9 +1,10 @@
 # GlobalFunctions
 
-ZenUtils add two global function to zenscript.
+ZenUtils add three global function to zenscript.
 
 * `typeof`: get an object's type. Returns String.
 * `toString`: Returns a string representation of the object.
+* `addRegexLogFilter`: takes a string regex, log messages that match the regex won't be log and sent to players. (totally suppressed)
 
 ## Example
 
