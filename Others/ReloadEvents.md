@@ -2,7 +2,7 @@
 
 @since 1.7.2
 
-ZenUtils allows you to reload events! ZenUtils use its own script loader `reloadableevents` to reload events, but it doesn't load scripts when game initializes. So you need to use multiple script loaders.
+ZenUtils allows you to reload events! ZenUtils use its own script loader `reloadableevents` to reload events, but it doesn't load scripts when game initializes. So you need to use multiple script loaders. CraftTweaker loader to load events when game starts, ReloadableEvents loader to reload them.
 
 ## Using
 
