@@ -6,4 +6,4 @@ ZenUtils allows you to reload events! ZenUtils use its own script loader `reload
 
 ## Using
 
-Add `#loader craftttweaker reloadableevents` to your event scripts. Then execute `/ct reloadevents` to reload events.
+Add `#loader crafttweaker reloadableevents` to your event scripts. Then execute `/ct reloadevents` to reload events.
