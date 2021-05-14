@@ -12,7 +12,7 @@ You'd better import the package to avoid errors and write script easier.
 
 * Using the `UUID.randomUUID()` to call a random UUID
 * Using the `UUID.fromString(String name)` to call a UUID according to String
-* Using the `entityObj.getUUID()` to get unique ID of entity.
+* Using the `entityObj.getUUIDObject()` to get unique ID of entity.
 
 ## ZenMethods
 
