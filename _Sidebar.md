@@ -35,6 +35,7 @@
 * [EnergyItem](https://github.com/friendlyhj/ZenUtils/wiki/EnergyItem)
 * [TileEntity](https://github.com/friendlyhj/ZenUtils/wiki/TileEntity)
 * [TileEntityInGame](https://github.com/friendlyhj/ZenUtils/wiki/TileEntityInGame)
+* [LateSetCoTFunction](https://github.com/friendlyhj/ZenUtils/wiki/LateSetCoTFunction)
 
 ## FTB Quests Events
 
