@@ -7,6 +7,7 @@
 * [ZenUtilsEntity](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntity)
 * [ZenUtilsPlayer](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsPlayer)
 * [ZenUtilsWorld](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsWorld)
+* [ExpandedCommandManager](https://github.com/friendlyhj/ZenUtils/wiki/ExpandedCommandManager)
 
 ## Classes
 
