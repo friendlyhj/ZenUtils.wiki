@@ -14,7 +14,7 @@
 * [CrTUUID](https://github.com/friendlyhj/ZenUtils/wiki/CrTUUID)
 * [CrTItemHandler](https://github.com/friendlyhj/ZenUtils/wiki/CrTItemHandler)
 * [CrTLiquidHandler](https://github.com/friendlyhj/ZenUtils/wiki/CrTLiquidHandler)
-* [ILiquidProperties](https://github.com/friendlyhj/ZenUtils/wiki/ILiquidProperties)
+* [ILiquidTankProperties](https://github.com/friendlyhj/ZenUtils/wiki/ILiquidTankProperties)
 * [StringList](https://github.com/friendlyhj/ZenUtils/wiki/StringList)
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
