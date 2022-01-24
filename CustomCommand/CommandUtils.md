@@ -1,6 +1,6 @@
 # CommandUtils
 
-CommandUtils provide some static method to help you to get player, entity that command acts on or notify command sender that he called command in wrong usage.
+CommandUtils provide some static methods to help you to get player, entity that command acts on or notify command sender that he called command in wrong usage.
 
 ## Importing the package
 
