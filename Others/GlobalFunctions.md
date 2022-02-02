@@ -1,6 +1,6 @@
 # GlobalFunctions
 
-ZenUtils add three global function to zenscript.
+ZenUtils adds three global functions to zenscript.
 
 * `typeof`: get an object's type. Returns String.
 * `toString`: Returns a string representation of the object.
