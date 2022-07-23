@@ -53,9 +53,11 @@ the core object of the catenation system. Use `ICatenationBuilder` to build one.
 Package: `mods.zenutils.Catenation`
 
 `void stop()`
+
 stops the catenation
 
 `boolean isStopped()` or `stopped` getter
+
 check if the catenation is stopped
 
 ### Functions
@@ -77,19 +79,25 @@ Package: `mods.zenutils.ICatenationBuilder`
 The return value is the builder itself to chain calling.
 
 Runs the function immediately as a part of the catenation.
+
 `ICatenationBuilder run(IWorldFunction function);`
 
 Sleeps some ticks.
+
 `ICatenationBuilder sleep(long ticks);`
 
 Sleeps until the condition is met.
+
 `ICatenationBuilder sleepUntil(IWorldCondition condition);`
 
 Stops the catenation (subsequent tasks) if the condition is met.
+
 `ICatenationBuilder stopWhen(IWorldCondition condition);`
 
 Equivalent to `run` method.
+
 `ICatenationBuilder then(IWorldFunction function)`
 
 Builds and starts the catenation.
+
 `Catenation start();`
