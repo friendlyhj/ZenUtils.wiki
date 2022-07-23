@@ -62,11 +62,11 @@ check if the catenation is stopped
 
 Package: `mods.zenutils.IWorldFunction`
 
-a function with a [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) and no return value.
+a function with an [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) parameter and no return value.
 
 Package: `mods.zenutils.IWorldCondition`
 
-a function with a [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) and a boolean return value.
+a function with an [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) parameter and a boolean return value.
 
 ### ICatenationBuilder
 
