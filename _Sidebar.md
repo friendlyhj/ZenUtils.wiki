@@ -60,6 +60,6 @@
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
 * [ReloadEvents](https://github.com/friendlyhj/ZenUtils/wiki/ReloadEvents)
-* [DelayManager](https://github.com/friendlyhj/ZenUtils/wiki/DelayManager)
+* [Catenation](https://github.com/friendlyhj/ZenUtils/wiki/Catenation)
 * [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
 * [HardFailPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/HardFailPreprocessor)
