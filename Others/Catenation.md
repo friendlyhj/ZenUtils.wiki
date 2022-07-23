@@ -37,7 +37,7 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
         .stopWhen(function(world) {
             return !player.alive;
         })
-        // start the sequence
+        // start the catenation
         .start();
 });
 ```
