@@ -19,6 +19,7 @@
 * [StringList](https://github.com/friendlyhj/ZenUtils/wiki/StringList)
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
+* [Catenation](https://github.com/friendlyhj/ZenUtils/wiki/Catenation)
 
 ## Custom Command
 
@@ -60,6 +61,5 @@
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
 * [ReloadEvents](https://github.com/friendlyhj/ZenUtils/wiki/ReloadEvents)
-* [Catenation](https://github.com/friendlyhj/ZenUtils/wiki/Catenation)
 * [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
 * [HardFailPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/HardFailPreprocessor)
