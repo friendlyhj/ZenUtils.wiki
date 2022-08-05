@@ -15,26 +15,29 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
     if (event.player.world.remote) return;
     event.player.world.catenation() // builds a new catenation
         // first, prints a debug message to the log
-        .run(function(world) {
+        // the context is a data holder that catenation tasks share
+        .run(function(world, context) {
             print("the start of catenation");
+            context.data = world.time;
         })
         // then, sleeps for 200 ticks
         .sleep(200)
         // then, after 200 ticks, sends a message to the player
         // 'then' method is equivalent to 'run' method, but it could be easier to read
-        .then(function(world) {
+        .then(function(world, context) {
             player.sendMessage("The message is shown 10 seconds after the player logs in");
+            player.sendMessage("You logged at world time" ~ context.data.asString());
         })
         // sleeps until the world is raining
-        .sleepUntil(function(world) {
+        .sleepUntil(function(world, context) {
             return world.raining;
         })
-        .then(function(world) {
+        .then(function(world, context) {
             player.sendMessage("It is raining!");
         })
         // stop the catenation if the player is dead, to prevent potential memory leak
         // if a catenation is stopped, subsequent tasks will not be ran.
-        .stopWhen(function(world) {
+        .stopWhen(function(world, context) {
             return !player.alive;
         })
         // start the catenation
@@ -60,15 +63,39 @@ stops the catenation
 
 check if the catenation is stopped
 
-### Functions
+### CatenationContext
+
+The data holder that catenation tasks share.
+
+Package: `mods.zenutils.CatenationContext`
+
+CatenationContext contains an [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData) to save data between catenation tasks. Call `data` getter/setter or `getData`/`setData` methods to access it.
+
+`void stop()`
+
+stops the catenation
+
+### IWorldFunction
 
 Package: `mods.zenutils.IWorldFunction`
 
-a function with an [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) parameter and no return value.
+The IWorldFunction function is a function with the following parameters (in this order):
+
+* [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) world: the world where catenation command is executed
+* CatenationContext context: the data holder that catenation tasks share
+
+The function doesn't have return value.
+
+### IWorldCondition
 
 Package: `mods.zenutils.IWorldCondition`
 
-a function with an [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) parameter and a boolean return value.
+The IWorldFunction function is a function with the following parameters (in this order):
+
+* [IWorld](https://docs.blamejared.com/1.12/en/Vanilla/World/IWorld) world: the world where catenation command is executed
+* CatenationContext context: the data holder that catenation tasks share
+
+The function should return a boolean.
 
 ### ICatenationBuilder
 
