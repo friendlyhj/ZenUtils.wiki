@@ -18,7 +18,7 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
         // the context is a data holder that catenation tasks share
         .run(function(world, context) {
             print("the start of catenation");
-            context.data = world.time;
+            context.data = world.time; // the data is an `IData`, int/long should be implicitly cast to IData
         })
         // then, sleeps for 200 ticks
         .sleep(200)
