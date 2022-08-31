@@ -19,13 +19,15 @@ StringList.singletonList(Object object)
 ## ZenMethods
 
 * String get(int index)
-* String set(int index, Object obj) -> return the old element in the index
+* String set(int index, Object obj) -> returns the old element in the index
 * boolean add(Object obj)
 * boolean remove(Object obj)
 * boolean contains(Object obj)
 * boolean add(String s)
 * boolean remove(String s)
 * contains(String s)
+* void clear()
+* boolean removeIf(StringPredicate filter) -> removes all of the strings that match the given predicate. Returns true if any strings were removed.
 
 ## Interating the list
 
