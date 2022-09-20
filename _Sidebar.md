@@ -60,6 +60,6 @@
 ## Others
 
 * [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
-* [ReloadEvents](https://github.com/friendlyhj/ZenUtils/wiki/ReloadEvents)
+* [ScriptReloading](https://github.com/friendlyhj/ZenUtils/wiki/ScriptReloading)
 * [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
 * [HardFailPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/HardFailPreprocessor)

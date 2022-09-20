@@ -2,7 +2,7 @@
 
 @since 1.8.0
 
-ZenUtils allows you to set CoT function lately. It means you can set it in crafttweaker scripts. With [ReloadEvents](https://github.com/friendlyhj/ZenUtils/wiki/ReloadEvents), you even can reload it!
+ZenUtils allows you to set CoT function lately. It means you can set it in crafttweaker scripts. With [ScriptReloading](https://github.com/friendlyhj/ZenUtils/wiki/ScriptReloading), you even can reload it!
 
 ## Item Block Functions
 
@@ -31,7 +31,7 @@ setFunction.zs
 
 ```zenscript
 // the loader setting allows you to reload the script
-#loader crafttweaker reloadableevents
+#loader crafttweaker reloadable
 import mods.contenttweaker.ActionResult;
 
 // get the CoT item and set function
