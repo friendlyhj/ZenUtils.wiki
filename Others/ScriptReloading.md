@@ -6,8 +6,9 @@ ZenUtils allows you to reload some scripts. ZenUtils uses its own script loader 
 
 These operations are reloadable:
 
-* Events
+* [Events](https://docs.blamejared.com/1.12/en/Vanilla/Events/Events)
 * [LateSetCoTFunction](https://github.com/friendlyhj/ZenUtils/wiki/LateSetCoTFunction)
+* [CustomCommand](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommand)
 
 ## Using
 
