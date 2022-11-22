@@ -30,4 +30,5 @@ Formats an integer with digit group separators. Returns a string
 `IStatFormatter.numberFormat(int amount);`
 
 Formats a decimal with 2 decimal digits.
+
 `IStatFormatter.decimalFormat(double amount);`
