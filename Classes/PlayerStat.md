@@ -33,9 +33,10 @@ The following methods are for items, blocks and entities.
 It is required to create a PlayerStat in game initialization. Creating a stat and putting it into a static variable is needed.
 
 Parameters:
-String id: The id of the PlayerStat
-[ITextComponent](https://docs.blamejared.com/1.12/en/Vanilla/Text/ITextComponent) name: The name of the PlayerStat, shown in the Statistics menu
-IStatFormatter formatter: How to display the stat amount, such as adding separator or converting to time format
+
+* String id: The id of the PlayerStat
+* [ITextComponent](https://docs.blamejared.com/1.12/en/Vanilla/Text/ITextComponent) name: The name of the PlayerStat, shown in the Statistics menu
+* [IStatFormatter](https://github.com/friendlyhj/ZenUtils/wiki/IStatFormatter) formatter: How to display the stat amount, such as adding separator or converting to time format
 
 ## ZenGetters
 
