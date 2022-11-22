@@ -2,6 +2,13 @@
 
 * [Home](https://github.com/friendlyhj/ZenUtils/wiki)
 
+## ZenScript Extension
+
+* [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
+* [ScriptReloading](https://github.com/friendlyhj/ZenUtils/wiki/ScriptReloading)
+* [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
+* [HardFailPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/HardFailPreprocessor)
+
 ## ZenExpansions
 
 * [ZenUtilsEntity](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntity)
@@ -20,6 +27,9 @@
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
 * [Catenation](https://github.com/friendlyhj/ZenUtils/wiki/Catenation)
+* [EntityRemoveEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityRemoveEvent)
+* [PlayerStat](https://github.com/friendlyhj/ZenUtils/wiki/PlayerStat)
+* [IStatFormatter](https://github.com/friendlyhj/ZenUtils/wiki/IStatFormatter)
 
 ## Custom Command
 
@@ -57,9 +67,3 @@
 * [CustomRewardEvent](https://github.com/friendlyhj/ZenUtils/wiki/CustomRewardEvent)
 * [CustomTaskEvent](https://github.com/friendlyhj/ZenUtils/wiki/CustomTaskEvent)
 
-## Others
-
-* [GlobalFunctions](https://github.com/friendlyhj/ZenUtils/wiki/GlobalFunctions)
-* [ScriptReloading](https://github.com/friendlyhj/ZenUtils/wiki/ScriptReloading)
-* [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
-* [HardFailPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/HardFailPreprocessor)
