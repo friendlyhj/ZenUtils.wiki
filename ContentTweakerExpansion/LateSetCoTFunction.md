@@ -13,7 +13,7 @@ ZenUtils adds CoT Item/Block bracket handler. You can get an [IItemRepresentatio
 <cotBlock:test_block>
 ```
 
-Note: You still register items and blocks in ContentTweaker scripts.
+Note: You still be required to register items and blocks in ContentTweaker scripts.
 
 ### Example
 
