@@ -40,6 +40,11 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
         .stopWhen(function(world, context) {
             return !player.alive;
         })
+        // the code that executed when the catenation is stopped
+        // @since 1.12.7
+        .onStop(function(world, context) {
+            print(context.status.name);
+        })
         // start the catenation
         .start();
 });
@@ -63,6 +68,14 @@ stops the catenation
 
 check if the catenation is stopped
 
+`void pause()`
+
+pauses the catenation. (since 1.12.8)
+
+`void play()`
+
+starts the catenation if it is paused. (since 1.12.8)
+
 ### CatenationContext
 
 The data holder that catenation tasks share.
@@ -71,9 +84,48 @@ Package: `mods.zenutils.CatenationContext`
 
 CatenationContext contains an [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData) to save data between catenation tasks. Call `data` getter/setter or `getData`/`setData` methods to access it.
 
+`CatenationStatus getStatus()` or `status` getter
+
+Gets the status of the catenation.
+
 `void stop()`
 
 stops the catenation
+
+### CatenationStatus
+
+@since 1.12.7
+
+Package: `mods.zenutils.CatenationStatus`
+
+You can use `name` getter to gets the name of the status (All capital letters), `==` operator to check if two CatenationStatus objects are equal, and `isStop` getter to check if it is stop.
+
+#### Enumerations
+
+The CatenationStatus is an enumeration. It has 7 enum constants. The methods below can get one.
+
+```zenscript
+// the catenation is working properly
+CatenationStatus.working();
+
+// the catenation is paused
+CatenationStatus.pause();
+
+// the catenation is stopped since all catenation tasks are completed
+CatenationStatus.finish();
+
+// the catenation is stopped by stop method call
+CatenationStatus.stopManual();
+
+// the catenation is stopped by stopWhen function
+CatenationStatus.stopInternal();
+
+// the catenation is stopped due to an exception in a catenation task or stopWhen function
+CatenationStatus.error();
+
+// the catenation is stopped since the linked world is unloaded. (for example, server stop)
+CatenationStatus.unload();
+```
 
 ### IWorldFunction
 
