@@ -82,7 +82,7 @@ The data holder that catenation tasks share.
 
 Package: `mods.zenutils.CatenationContext`
 
-CatenationContext contains an [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData) to save data between catenation tasks. Call `data` getter/setter or `getData`/`setData` methods to access it.
+CatenationContext contains an [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData) to save data between catenation tasks. Call `data` getter/setter or `getData`/`setData` methods to access it. And `hasData` method to check whether it has a custom data or not.
 
 `CatenationStatus getStatus()` or `status` getter
 
