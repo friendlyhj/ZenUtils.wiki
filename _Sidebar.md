@@ -31,6 +31,7 @@
 * [EntityRemoveEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityRemoveEvent)
 * [PlayerStat](https://github.com/friendlyhj/ZenUtils/wiki/PlayerStat)
 * [IStatFormatter](https://github.com/friendlyhj/ZenUtils/wiki/IStatFormatter)
+* [GameRuleHelper](https://github.com/friendlyhj/ZenUtils/wiki/GameRuleHelper)
 
 ## Custom Command
 
