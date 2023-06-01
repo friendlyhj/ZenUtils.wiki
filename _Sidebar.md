@@ -9,6 +9,7 @@
 * [SuppressErrorPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/SuppressErrorPreprocessor)
 * [HardFailPreprocessor](https://github.com/friendlyhj/ZenUtils/wiki/HardFailPreprocessor)
 * [OrderlyMap](https://github.com/friendlyhj/ZenUtils/wiki/OrderlyMap)
+* [IData Deep Update](https://github.com/friendlyhj/ZenUtils/wiki/DeepDataUpdate)
 
 ## ZenExpansions
 
