@@ -13,3 +13,5 @@ These operations are reloadable:
 ## Using
 
 Add `#loader crafttweaker reloadable` to your event scripts. Then execute `/ct reload` to reload events.
+
+Or `#reloadable` for alias (since 1.14.0)
