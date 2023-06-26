@@ -30,6 +30,8 @@ playerObj.takeStat(PlayerStat.getBasicStat("stat.jump"));
 
 ## Player Interaction Simulation
 
+@since 1.14.3
+
 ZenUtils allows to simulate a player interaction (right or left click). These methods are supposed to called only on server side.
 
 ### simulateRightClickItem
