@@ -29,7 +29,7 @@
 * [HexHelper](https://github.com/friendlyhj/ZenUtils/wiki/HexHelper)
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
 * [Catenation](https://github.com/friendlyhj/ZenUtils/wiki/Catenation)
-* [PersistedCatenation](https://github.com/friendlyhj/ZenUtils/wiki/PersisitedCatenation)
+* [PersistedCatenation](https://github.com/friendlyhj/ZenUtils/wiki/PersistedCatenation)
 * [EntityRemoveEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityRemoveEvent)
 * [PlayerStat](https://github.com/friendlyhj/ZenUtils/wiki/PlayerStat)
 * [IStatFormatter](https://github.com/friendlyhj/ZenUtils/wiki/IStatFormatter)
