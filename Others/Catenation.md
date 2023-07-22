@@ -4,7 +4,7 @@
 
 A catenation is a series of tasks that run each other after ticks. It replaces the old `DelayManager` with a clearer syntax and more features.
 
-Catenation is not serialized. This means catenation is not persisted. All catenation will stop when the server stops, but it won't restart when the server restarts. You can use [custom world data](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsWorld) to save some information during the catenation.
+Catenation is not serialized. This means catenation is not persisted. All catenation will stop when the server stops, but it won't restart when the server restarts. Check [PersistedCatenation](https://github.com/friendlyhj/ZenUtils/wiki/PersistedCatenation) to get catenation can be saved and restart when the server starts next time.
 
 ## Example
 
@@ -102,7 +102,7 @@ You can use `name` getter to gets the name of the status (All capital letters), 
 
 #### Enumerations
 
-The CatenationStatus is an enumeration. It has 7 enum constants. The methods below can get one.
+The CatenationStatus is an enumeration. It has 8 enum constants. The methods below can get one.
 
 ```zenscript
 // the catenation is working properly
@@ -125,6 +125,10 @@ CatenationStatus.error();
 
 // the catenation is stopped since the linked world is unloaded. (for example, server stop)
 CatenationStatus.unload();
+
+// the catenation is waiting to serialize
+// @since 1.13.0
+CatenationStatus.serial();
 ```
 
 ### IWorldFunction
