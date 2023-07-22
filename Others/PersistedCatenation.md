@@ -55,7 +55,7 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
 
 ## Available Serializable Objects
 
-| Type      | Define in builder   | Access in context   | Give in starter | When is it ready | Default Serial Key |
+| Type      | Define in builder   | Access in context   | Give in starter | When is it ready | Default Serialize Key |
 | --------- | ----------- | ----------------------------- | ------------- | ------------- | --------- |
 | IPlayer   | `addPlayerHolder(key)` | `getPlayer(key)` | `withPlayer(player, key)` | The player is in the world | `"player"` |
 | IEntity   | `addEntityHolder(key)` | `getEntity(key)` | `withEntity(entity, key)` | The entity is alive | `"entity"` |
