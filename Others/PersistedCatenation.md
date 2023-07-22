@@ -13,7 +13,7 @@ Persisted Catenation can hold some serializable objects. These objects should be
 This behavior should be ran in script loading, rather than events. It is reloadable.
 
 ```zenscript
-mods.zenutils.CatenationPersistence.CatenationPersistence.registerPersistedCatenation("sendMessage")
+mods.zenutils.CatenationPersistence.registerPersistedCatenation("sendMessage")
     // defines catenation tasks
     // The function is a mods.zenutils.ICatenationFactory
     // Takes an IWorld, and returns a Catenation
