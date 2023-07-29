@@ -51,7 +51,7 @@ Probably return value: `SUCCESS` `PASS` `FAIL`
 
 ### simulateRightClickBlock
 
-Simulates a player right clicking a block with a item in hand.
+Simulates a player right clicking a block with an item in hand.
 
 Returns a string represents the result of this interaction.
 
