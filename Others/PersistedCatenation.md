@@ -35,7 +35,7 @@ mods.zenutils.CatenationPersistence.registerPersistedCatenation("sendMessage")
 
 ## Runs a persisted catenation
 
-Call `mods.zenutils.CatenationPersistence.startPersistedCatenation(String key, IWorld world)` to start a persisted catenation. Since it takes an IWorld, the function only can be invoked in events. The method returns a PersistedCatenationStarter. Give serializable objects and start the catenation by it.
+Call `mods.zenutils.CatenationPersistence.startPersistedCatenation(String key, IWorld world)` or `world.persistedCatenation(String key)` start a persisted catenation. Since it takes an IWorld, the function only can be invoked in events. The method returns a PersistedCatenationStarter. Give serializable objects and start the catenation by it.
 
 ```zenscript
 import crafttweaker.event.PlayerLoggedInEvent;
