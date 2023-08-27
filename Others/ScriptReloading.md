@@ -9,6 +9,7 @@ These operations are reloadable:
 * [Events](https://docs.blamejared.com/1.12/en/Vanilla/Events/Events)
 * [LateSetCoTFunction](https://github.com/friendlyhj/ZenUtils/wiki/LateSetCoTFunction)
 * [CustomCommand](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommand)
+* [Entity Drops](https://docs.blamejared.com/1.12/en/Vanilla/Entities/IEntityDefinition#drops)
 
 ## Using
 
