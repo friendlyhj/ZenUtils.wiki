@@ -18,4 +18,8 @@ entityObj.setMotionVector(crafttweaker.world.IVector3d.create(0.5D, 1.0D, 0.5D))
 // Get entities' unique ID
 // Will return CrTUUID object.
 entityObj.getUUIDObject();
+
+// Updates entities' nbt
+// Differ from CraftTweaker setNBT, which only modifies entities' ForgeData
+entityObj.updateNBT(IData data);
 ```
