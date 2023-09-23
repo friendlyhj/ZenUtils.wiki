@@ -2,7 +2,7 @@
 
 @since 1.12.0
 
-ZenUtils allows you to reload some scripts. ZenUtils uses its own script loader `reloadable` to reload events, but it doesn't load scripts when game initializes. So you need to use multiple script loaders. CraftTweaker loader to load events when game starts, Reloadable loader to reload them.
+ZenUtils allows you to reload some scripts. By default, all scripts are not reloadable. Some configurations is required.
 
 These operations are reloadable:
 
@@ -11,8 +11,10 @@ These operations are reloadable:
 * [CustomCommand](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommand)
 * [Entity Drops](https://docs.blamejared.com/1.12/en/Vanilla/Entities/IEntityDefinition#drops)
 
+Install [ZenRecipeReload](https://legacy.curseforge.com/minecraft/mc-mods/zenrecipereload) to get recipe reloading.
+
 ## Using
 
-Add `#loader crafttweaker reloadable` to your event scripts. Then execute `/ct reload` to reload them.
+Basically, Add `#reloadable` preprocessor to mark a script reloadable.
 
-Or `#reloadable` for alias (since 1.14.0)
+Or call `addReloadableLoader(loaderName as string)` global function to mark all scripts with a specific loader reloadable. For example: `addReloadableLoader("crafttweaker")`. But "reload" some unsupported operators may produce unexpected behaviors, you are supposed to add `#notreloadable` preprocessor to mark some script not reloadable explicitly.
