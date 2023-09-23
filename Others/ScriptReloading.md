@@ -11,7 +11,7 @@ These operations are reloadable:
 * [CustomCommand](https://github.com/friendlyhj/ZenUtils/wiki/ZenCommand)
 * [Entity Drops](https://docs.blamejared.com/1.12/en/Vanilla/Entities/IEntityDefinition#drops)
 
-Install [ZenRecipeReload](https://legacy.curseforge.com/minecraft/mc-mods/zenrecipereload) to get recipe reloading.
+Install [ZenRecipeReload](https://curseforge.com/minecraft/mc-mods/zenrecipereload) to get recipe reloading.
 
 ## Using
 
