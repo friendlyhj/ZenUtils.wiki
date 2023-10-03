@@ -2,7 +2,7 @@
 
 @since 1.12.0
 
-ZenUtils allows you to reload some scripts. By default, all scripts are not reloadable. Some configurations is required.
+ZenUtils allows you to reload some scripts. Run `/ct reload` command to reload scripts. By default, all scripts are not reloadable. Some configurations is required.
 
 These operations are reloadable:
 
