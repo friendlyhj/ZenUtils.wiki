@@ -17,4 +17,4 @@ Install [ZenRecipeReload](https://curseforge.com/minecraft/mc-mods/zenreciperelo
 
 Basically, Add `#reloadable` preprocessor to mark a script reloadable.
 
-Or call `addReloadableLoader(loaderName as string)` global function to mark all scripts with a specific loader reloadable. For example: `addReloadableLoader("crafttweaker")`. But "reload" some unsupported operators may produce unexpected behaviors, you are supposed to add `#notreloadable` preprocessor to mark some script not reloadable explicitly.
+Or call `addReloadableLoader(loaderName as string)` global function to mark all scripts with a specific loader reloadable. For example: `addReloadableLoader("crafttweaker")`. But "reload" some unsupported operations may produce unexpected behaviors, you are supposed to add `#notreloadable` preprocessor to mark some script not reloadable explicitly.
