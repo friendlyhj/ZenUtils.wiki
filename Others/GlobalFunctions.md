@@ -13,6 +13,7 @@ Global functions to zenscript added by ZenUtils.
 * `floatArrayOf`: takes an int and an optional float, creates a new float array with given length, and filled with an optional element.
 * `doubleArrayOf`: takes an int and an optional double, creates a new double array with given length, and filled with an optional element.
 * `boolArrayOf`: takes an int and an optional float, creates a new bool array with given length, and filled with an optional element.
+* `scriptStatus`: no argument, Returns an int representing the phase of the game. 0 -> initializing game. 1 -> Reloading scripts. 2 -> the game has started.
 
 ## Example
 

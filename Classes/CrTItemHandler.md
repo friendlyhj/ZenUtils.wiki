@@ -12,8 +12,9 @@ You'd better import the package to avoid errors and write script easier.
 
 ## Getting an instance
 
-* `world.getItemHandler(IBlockPos pos, @Optional IFacing facing)` get item handler from Tile entity's container.
-* `player.getPlayerInventoryItemHandler()` get item handler represents player's inventory.
+* `world.getItemHandler(IBlockPos pos, @Optional IFacing facing)` gets item handler from Tile entity's container.
+* `player.getPlayerInventoryItemHandler()` gets item handler represents player's inventory.
+* `player.getPlayerBaubleItemHandler()` gets item handler represents player's [Baubles](https://www.curseforge.com/minecraft/mc-mods/baubles) inventory.
 
 ## ZenGetters
 
@@ -24,6 +25,10 @@ You'd better import the package to avoid errors and write script easier.
 * `IItemStack getStackInSlot(int slot)`
 
 Returns the ItemStack in a given slot. The result's stack size may be greater than the item stack's max size. If the result is null, then the slot is empty.
+
+* `bool setStackInSlot(int slot, IItemStack stack)`
+
+Sets an ItemStack in a given slot. Returns true if the item handler accepts the operation.
 
 * `IItemStack insertItem(int slot, IItemStack stack, bool simulate)`
 
