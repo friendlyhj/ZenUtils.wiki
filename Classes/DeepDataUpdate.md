@@ -65,7 +65,7 @@ val appendTestA as IData = {pos: [{x: 5, y: 6, z: 7}]};
 val appendTestB as IData = {pos: [{z: 8}, {x: 10, y: 11, z: 12}]};
 // prints {pos: [{x: 5, y: 6, z: 7}, {z: 8}, {x: 10, y: 11, z: 12}]}
 // adds a new element the list at key pos
-print(appendTestA.deepUpdate(appendTestA, MERGE));
+print(appendTestA.deepUpdate(appendTestB, MERGE));
 
 val listTestA as IData = ["a", "b", "c", "d"];
 val listTestB as IData = ["d", "e", "f", "g"];
