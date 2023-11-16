@@ -21,7 +21,7 @@ val b as IData = {
 print(a.update(b));
 ```
 
-It prints `{foo: {abc: 0}, baz: 5}`. The previous element `bar: 0` in sub-data `foo` is overwrote. ZenUtils adds `IData#deepUpdate` method, which also updates sub-data.
+It prints `{foo: {abc: 1}, baz: 5}`. The previous element `bar: 0` in sub-data `foo` is overwrote. ZenUtils adds `IData#deepUpdate` method, which also updates sub-data.
 
 Same as `IData#update`, the method doesn't modify the original data, it returns a new data with updated values.
 
