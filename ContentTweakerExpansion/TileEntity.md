@@ -44,9 +44,9 @@ te.onTick = function(tileEntity, world, pos) {
             player.sendChat("xxx");
         }
     } else {
-        tileEntity.updateCustomData({time: 0});
+        tileEntity.updateCustomData({time: 1});
         // Equivilant to
-        // tileEntity.data = tileEntity.data + {time: 0};
+        // tileEntity.data = tileEntity.data + {time: 1};
     }
 };
 te.register();
