@@ -30,10 +30,17 @@
 * [StaticString](https://github.com/friendlyhj/ZenUtils/wiki/StaticString)
 * [Catenation](https://github.com/friendlyhj/ZenUtils/wiki/Catenation)
 * [PersistedCatenation](https://github.com/friendlyhj/ZenUtils/wiki/PersistedCatenation)
-* [EntityRemoveEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityRemoveEvent)
 * [PlayerStat](https://github.com/friendlyhj/ZenUtils/wiki/PlayerStat)
 * [IStatFormatter](https://github.com/friendlyhj/ZenUtils/wiki/IStatFormatter)
 * [GameRuleHelper](https://github.com/friendlyhj/ZenUtils/wiki/GameRuleHelper)
+
+## Events
+
+* [EntityRemoveEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityRemoveEvent)
+* [EntityItemDeathEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityItemDeathEvent)
+* [EntityItemFallEvent](https://github.com/friendlyhj/ZenUtils/wiki/EntityItemFallEvent)
+* [WorldEvents](https://github.com/friendlyhj/ZenUtils/wiki/WorldEvents)
+* [GenericEventManger](https://github.com/friendlyhj/ZenUtils/wiki/GenericEventManager)
 
 ## Custom Command
 

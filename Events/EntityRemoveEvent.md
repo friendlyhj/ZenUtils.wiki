@@ -20,7 +20,7 @@ EntityRemove Event implements the following interfaces and are able to call all 
 
 This code calls an event handler of EntityRemove event.
 
-`events.onEntityRemove(function as EntityRemoveEvent {...} );`
+`events.onEntityRemove(function(event as EntityRemoveEvent) {...} );`
 
 ## ZenGetters/ZenSetters
 
@@ -28,4 +28,4 @@ The following information can be retrieved/set during the event:
 
 | ZenGetter       | Return Type                          |
 |-----------------|--------------------------------------|
-| `world`         | [IWorld](/Vanilla/World/IWorld/) |
+| `world`         | IWorld |
