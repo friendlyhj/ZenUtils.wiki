@@ -27,7 +27,7 @@ events.onEntityLivingAttacked(function(event as EntityLivingAttackedEvent) {
 });
 ```
 
-## EntityPriority
+## EventPriority
 
 Defines the priority of the event listener
 
