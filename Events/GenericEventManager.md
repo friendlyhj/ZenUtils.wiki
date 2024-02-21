@@ -2,7 +2,7 @@
 
 @since 1.16.0
 
-GenericEventManager is an expansion of CraftTweaker event manager, add a method to register handler for almost all events. In addition, it adds event priority and receive canceled parameter, making possible to control other mod logic that listened the same event.
+GenericEventManager is an expansion of CraftTweaker event manager, adds a method to register handler for almost all events. In addition, it adds event priority and receive canceled parameter, making possible to control other mod logic that listen to the same event.
 
 ## Usage
 
