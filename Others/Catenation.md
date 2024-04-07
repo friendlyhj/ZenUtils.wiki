@@ -92,6 +92,8 @@ Gets the status of the catenation.
 
 stops the catenation
 
+`catenation` getter to get `Catenation`
+
 ### CatenationStatus
 
 @since 1.12.7

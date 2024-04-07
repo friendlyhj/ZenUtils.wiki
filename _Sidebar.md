@@ -14,6 +14,7 @@
 ## ZenExpansions
 
 * [ZenUtilsEntity](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntity)
+* [ZenUtilsEntityDefinition](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsEntityDefinition)
 * [ZenUtilsPlayer](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsPlayer)
 * [ZenUtilsWorld](https://github.com/friendlyhj/ZenUtils/wiki/ZenUtilsWorld)
 * [ExpandedCommandManager](https://github.com/friendlyhj/ZenUtils/wiki/ExpandedCommandManager)
