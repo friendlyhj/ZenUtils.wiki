@@ -16,7 +16,7 @@ print(`hello, ${name}!`); // hello, world!
 Any expressions are allowed, including variables, getters, functions and nested template string.
 
 ```zenscript
-import crafttweaker.event.EntityLivingAttackedEvent;import crafttweaker.event.EntityLivingAttackedEvent;
+import crafttweaker.event.EntityLivingAttackedEvent;
 
 events.onEntityLivingAttacked(function(event as EntityLivingAttackedEvent) {
     val entity = event.entity;
