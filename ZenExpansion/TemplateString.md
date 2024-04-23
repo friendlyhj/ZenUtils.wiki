@@ -24,6 +24,9 @@ events.onEntityLivingAttacked(function(event as EntityLivingAttackedEvent) {
 });
 
 // out: st:   foo
+val flag as bool = true;
+val a as string = "foo";
+val b as string = "bar";
 print(`out: ${`nest:   ${flag ? a : b}`.substring(2)}`);
 ```
 
