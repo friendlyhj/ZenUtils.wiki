@@ -6,7 +6,7 @@ Template string is an enhanced string. It can be embedded with several expressio
 
 ## Usage
 
-Warp backquote (\`) to define a template string, and use `${}` to embed a expression
+Wrap backquote (\`) to define a template string, and use `${}` to embed a expression
 
 ```zenscript
 val name as string = "world";
