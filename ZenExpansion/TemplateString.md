@@ -13,7 +13,7 @@ val name as string = "world";
 print(`hello, ${name}!`); // hello, world!
 ```
 
-Any expressions are allowed, including variables, getters, functions and nested template string.
+Most expressions are allowed, including variables, getters, functions, but nested template string is not supported currently.
 
 ```zenscript
 import crafttweaker.event.EntityLivingAttackedEvent;
@@ -22,12 +22,6 @@ events.onEntityLivingAttacked(function(event as EntityLivingAttackedEvent) {
     val entity = event.entity;
     print(`entity ${typeof(entity)} ${entity.x} ${entity.y} ${entity.z}`);
 });
-
-// out: st:   foo
-val flag as bool = true;
-val a as string = "foo";
-val b as string = "bar";
-print(`out: ${`nest:   ${flag ? a : b}`.substring(2)}`);
 ```
 
 ## Template Bracket Handler
