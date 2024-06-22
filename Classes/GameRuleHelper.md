@@ -2,11 +2,9 @@
 
 This allows you to create custom gamerules, and get the value of any existing gamerule.
 
-
 ## Import the package
 
-``mods.zenutils.GameRuleHelper``
-
+`mods.zenutils.GameRuleHelper`
 
 ## Methods
 
@@ -23,6 +21,3 @@ Get the instance from `IWorld` using ZenGetter `gameRuleHelper`, or method `getG
 * int getInt(String name) --- get the rule value as int type.
 
 * String getString(String name) --- get the rule value as string type.
-
-
-

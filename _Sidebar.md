@@ -11,6 +11,7 @@
 * [OrderlyMap](https://github.com/friendlyhj/ZenUtils/wiki/OrderlyMap)
 * [IData Deep Update](https://github.com/friendlyhj/ZenUtils/wiki/DeepDataUpdate)
 * [Template String](https://github.com/friendlyhj/ZenUtils/wiki/TemplateString)
+* [Native Method Access](https://github.com/friendlyhj/ZenUtils/wiki/NativeMethodAccess)
 
 ## ZenExpansions
 
