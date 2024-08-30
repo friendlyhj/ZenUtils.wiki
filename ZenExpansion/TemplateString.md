@@ -26,7 +26,7 @@ events.onEntityLivingAttacked(function(event as EntityLivingAttackedEvent) {
 
 ## Template Bracket Handler
 
-Similar ability is also implemented in bracket handlers. You doesn't need itemUtils or `IGame` functions anymore.
+Similar ability is also implemented in bracket handlers. You don't need itemUtils or `IGame` functions anymore.
 
 * Only CraftTweaker and ContentTweaker standard bracket handlers are supported.
 * About item bracket handler, `item:` prefix can not be omitted.
