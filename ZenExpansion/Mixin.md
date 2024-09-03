@@ -4,6 +4,8 @@
 
 [Mixin](https://github.com/SpongePowered/Mixin) is a framework to hook into runtime class loading to modify java code. ZenUtils allows to use mixin by zenscript.
 
+The feature is disabled by default. You should enable it in config first.
+
 ## Create a mixin script
 
 All mixin scripts are loaded by loader `mixin`. (i.e. `#loader mixin`) They are not reloadable certainly. Mixin relies a class and annotations. So we need to write zenClass and annotation mechanism. ZenUtils adds a preprocessor to resolve annotation.
