@@ -29,7 +29,7 @@ zenClass MixinTilePlugBase {
 }
 ```
 
-The `#mixin NAME` is the header of mixin preprocessor, to define which annotation. A json after the header line describes the annotation contents (can be omitted). It still is considered as a preprocessor, so `#` is still required to be put at the start of every line. Then we writes a function or a field after the json. There cannot be an empty line between the three parts.
+The `#mixin NAME` is the header of mixin preprocessor, to define which annotation. A json after the header line describes the annotation contents (can be omitted). It still is considered as a preprocessor, so `#` is still required to be put at the start of every line. Then we write a function or a field after the json. There cannot be an empty line between the three parts.
 
 The example is translated to such java code.
 
