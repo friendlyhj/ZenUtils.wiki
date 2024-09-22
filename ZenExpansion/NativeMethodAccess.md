@@ -49,10 +49,6 @@ for s in set { // iterate it, the type of s variable is string
 }
 ```
 
-## Comparable interface
-
-If a class implements `Comparable`, compare operators are available.
-
 ## Check Equals
 
 `==` `!=` operator are available to all native classes, it calls `Objects.equals` java method.
