@@ -14,7 +14,7 @@ Besides the name of the native class, `native.` prefix is required.
 
 All public methods and fields are accessible by zenscript.
 
-## Conversion between Minecraft classes and CraftTweaker class
+## Conversion between Minecraft classes and CraftTweaker classes
 
 CraftTweaker has tons of classes, like `IWorld`, `IPlayer` and so on, which are basically wrappers of Minecraft classes. Native Minecraft classes are required for native methods, but in crafttweaker events and other zenscript api, only CraftTweaker wrappers are given. Thus, conversion between each other is necessary.
 
