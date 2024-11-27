@@ -43,6 +43,21 @@ public class MixinTilePlugBase {
 }
 ```
 
+Since v1.21.2, these three parts can be compressed to single line. `#mixin Mixin` can be shorten to `#mixin`.
+
+```zenscript
+#loader mixin
+
+// after v1.21.2
+#mixin {targets: "zmaster587.libVulpes.tile.energy.TilePlugBase"}
+zenClass MixinTilePlugBase {
+    #mixin ModifyConstant {method: "getMaxEnergy", constant: {intValue: 10000}}
+    function modifyMaxEnergyModifier(value as int) as int {
+        return 20000000;
+    }
+}
+```
+
 ## Static functions
 
 Some functions are required to be static by mixin. But zenscript doesn't allow static functions in zenClass. Add `#mixin Static` to mark the function is static.
