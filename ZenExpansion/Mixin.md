@@ -43,7 +43,7 @@ public class MixinTilePlugBase {
 }
 ```
 
-Since v1.21.2, these three parts can be compressed to single line. `#mixin Mixin` can be shorten to `#mixin`.
+Since v1.21.2, these three parts can be compressed to single line. `#mixin Mixin` can be shortened to `#mixin`.
 
 ```zenscript
 #loader mixin
