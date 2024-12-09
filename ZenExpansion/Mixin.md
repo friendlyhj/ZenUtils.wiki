@@ -96,7 +96,7 @@ In mixin scripts, only native types are allowed, because mixin scripts are loade
 
 ## this0
 
-In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to target class. In zenscript, if there is only one target class, you can just call `this0` variable, it is already casted to target class. You can also use it to call (public) functions and fields of the super class.
+In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to target class. In zenscript, if there is only one target class, you can just call `this0` variable, it is already casted to target class. You can also use it to call functions and fields of the super class, including private and protected members!
 
 ## Mixin config
 
