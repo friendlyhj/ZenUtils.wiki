@@ -116,3 +116,37 @@ It includes:
 * Mixin/ASM
 * Other language lib (scala kotlin groovy)
 * Java low-level code (`java.lang`, `jdk.`, `sun.`, ...)
+
+## `java.lang.Class` access
+
+@since 1.22.4
+
+`java.lang.Class` is the core of Java Reflection API, it should be forbidden generally speaking. However, many mod codes also use it. In order to call these codes, ZenUtils allows to access it with any reflection permission denied.
+
+```zenscript
+import native.java.lang.Class; // import
+import native.java.util.List;
+import native.net.minecraft.item.ItemStack;
+
+// call `class` static getter to get a class
+val listClass = List.class;
+
+// prints "class java.util.List"
+print(toString(listClass));
+
+val item as ItemStack = <minecraft:apple>.native;
+
+// gets the runtime class of an object
+// these two are equivalent
+// only native objects are supported
+// node: if the object is a forbidden one, the getter will return its unbanned nearest parent class
+val itemClass = item.class;
+val itemClass2 = item.getClass();
+
+// all members of Class are forbidden, you can only pass Class object to mod code
+print(itemClass.getName()); // error
+val methods = itemClass.getMethods(); // error
+
+// of course, you can not get a class from a string
+Class.forName("java.io.InputStream"); // error
+```
