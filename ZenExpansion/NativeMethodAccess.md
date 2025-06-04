@@ -125,13 +125,13 @@ It includes:
 
 ```zenscript
 import native.java.lang.Class; // import
-import native.java.util.List;
+import native.java.util.ArrayList;
 import native.net.minecraft.item.ItemStack;
 
 // call `class` static getter to get a class
-val listClass = List.class;
+val listClass = ArrayList.class;
 
-// prints "class java.util.List"
+// prints "class java.util.ArrayList"
 print(toString(listClass));
 
 val item as ItemStack = <minecraft:apple>.native;
