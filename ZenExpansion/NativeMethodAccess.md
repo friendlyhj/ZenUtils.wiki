@@ -139,7 +139,7 @@ val item as ItemStack = <minecraft:apple>.native;
 // gets the runtime class of an object
 // these two are equivalent
 // only native objects are supported
-// node: if the object is a forbidden one, the getter will return its unbanned nearest parent class
+// if the object is a forbidden one, the getter will return its unbanned nearest parent class
 val itemClass = item.class;
 val itemClass2 = item.getClass();
 
