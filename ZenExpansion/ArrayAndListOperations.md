@@ -76,8 +76,13 @@ zenClass E[] {
     // Unlike list, E can't be primitive types
     function isSorted(comparator as function(E, E)int) as bool;
 
+    // Finds the last index of the given object in the array
+    // If not found, returns -1
+    function lastIndexOf(element as E) as int;
+
     // Finds the last index of the given object in the array starting at the given index.
     // If not found, returns -1
+    // For list, use slice instead
     function lastIndexOf(element as E, startIndex as int) as int;
 
     // Removes the element at the specified position from the array. All subsequent elements are shifted to the left (subtracts one from their indices).
