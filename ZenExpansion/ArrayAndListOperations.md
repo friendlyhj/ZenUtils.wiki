@@ -103,7 +103,7 @@ zenClass E[] {
     // Removes all the occurrences of the specified elements from the array.
     // Returns a new array with the same elements of the array except the given element
     // For list, use removeAllOccurrences instead (double r)
-    function removeAllOccurences(E... as element) as E[];
+    function removeAllOccurences(E as element) as E[];
 
     // Reverses the order of the array.
     // Returns the array itself.
@@ -191,7 +191,7 @@ zenClass [E] {
     // Removes all the occurrences of the specified elements from the list.
     // Returns the list itself
     // For list, use removeAllOccurences instead (single r)
-    function removeAllOccurrences(E... as element) as [E];
+    function removeAllOccurrences(E as element) as [E];
 
     // Reverses the order of the list.
     // Returns the list itself.
