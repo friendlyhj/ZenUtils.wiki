@@ -179,9 +179,9 @@ zenClass [E] {
     function removeByIndex(indices... as int) as [E];
 
     // Removes the first occurrence of the specified element from the list.
-    // Returns the list itself
+    // Returns NOTHING
     // For array, use removeElement instead
-    function remove(E as element) as [E];
+    function remove(E as element) as void;
 
     // Removes the first occurrence of the specified elements from the list.
     // Returns the list itself
