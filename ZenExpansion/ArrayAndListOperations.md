@@ -111,32 +111,32 @@ zenClass E[] {
     function removeAllOccurences(E as element) as E[];
 
     // Reverses the order of the array.
-    // Returns the array itself.
+    // Returns nothing.
     // There is no special handling for multi-dimensional arrays.
-    function reverse() as E[];
+    function reverse() as void;
 
     // Shifts the order of the array.
-    // Returns the array itself.
-    function shift(offset as int) as E[];
+    // Returns nothing.
+    function shift(offset as int) as void;
 
     // Sorts the array according to natural ordering
-    // Returns the array itself.
-    function sort() as E[];
+    // Returns nothing.
+    function sort() as void;
 
     // Sorts the array according to the provided Comparator.
-    // Returns the array itself.
+    // Returns nothing.
     // The function should return a negative integer, zero, or a positive integer as the first argument is less than, equal to, or greater than the second.
     // Unlike list, E can't be primitive types
-    function sort(comparator as function(E, E)int) as E[];
+    function sort(comparator as function(E, E)int) as void;
 
     // Shifts the order of the array in specified range
-    // Returns the array itself.
+    // Returns nothing.
     // For list, use slice instead
-    function shift(offset as int, startIndex as int, endIndex as int) as E[];
+    function shift(offset as int, startIndex as int, endIndex as int) as void;
 
     // Swaps two elements of the array.
-    // Returns the array itself.
-    function swap(index1 as int, index2 as int) as E[];
+    // Returns nothing.
+    function swap(index1 as int, index2 as int) as void;
 }
 
 zenClass [E] {
