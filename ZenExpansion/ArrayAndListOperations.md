@@ -127,7 +127,7 @@ zenClass E[] {
     // Returns the array itself.
     // The function should return a negative integer, zero, or a positive integer as the first argument is less than, equal to, or greater than the second.
     // Unlike list, E can't be primitive types
-    function sort(function(E, E)int) as E[];
+    function sort(comparator as function(E, E)int) as E[];
 
     // Shifts the order of the array in specified range
     // Returns the array itself.
@@ -211,11 +211,11 @@ zenClass [E] {
     // Returns the list itself.
     function sort() as [E];
 
-    // Sorts the array according to the provided Comparator.
-    // Returns the array itself.
+    // Sorts the list according to the provided Comparator.
+    // Returns the list itself.
     // The function should return a negative integer, zero, or a positive integer as the first argument is less than, equal to, or greater than the second.
     // Unlike array, E can be primitive types
-    function sort(function(E, E)int) as [E];
+    function sort(comparator as function(E, E)int) as [E];
 
     // Swaps two elements of the list.
     // Returns the list itself.
