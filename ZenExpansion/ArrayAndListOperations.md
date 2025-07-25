@@ -195,7 +195,7 @@ zenClass [E] {
 
     // Removes all the occurrences of the specified elements from the list.
     // Returns the list itself
-    // For list, use removeAllOccurences instead (single r)
+    // For array, use removeAllOccurences instead (single r)
     function removeAllOccurrences(E as element) as [E];
 
     // Reverses the order of the list.
