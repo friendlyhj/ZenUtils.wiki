@@ -115,6 +115,16 @@ zenClass MixinFooBar {
     function getPrivateField() as Type {
         return this0.privateField;
     }
+
+    #mixin Shadow
+    static privateStaticField as Type;
+
+    // creates a method to expose a private static field
+    // this0 doesn't handle static methods, we have to shadow them
+    #mixin Static
+    function getPrivateStaticField() as Type {
+        return privateStaticField;
+    }
 }
 ```
 
@@ -122,9 +132,12 @@ zenClass MixinFooBar {
 #loader crafttweaker
 import native.foo.Bar;
 
-val bar as Bar = ...;
-// call the method
-bar.getPrivateField();
+val barObj as Bar = ...;
+
+// gets the private field
+barObj.getPrivateField();
+// gets the private static field
+Bar.getPrivateStaticField();
 ```
 
 ## More examples
