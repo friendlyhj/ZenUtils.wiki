@@ -102,6 +102,31 @@ In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to 
 
 Where is the mixin config json? No, zenutils loads mixin classes dynamically. You needn't define mixin class name in mixin config. If the target class is client only, add `#sideonly client` preprocessor to make the mixin script is only loaded on client.
 
+## Private Member Access
+
+Functions without mixin annotations will be injected to the target class directly. That means you can add methods to the target class, and invoke them later. Mixin functions can access private members, so it can be used to expose them to outer scripts.
+
+```zenscript
+#loader mixin
+
+#mixin {targets: "foo.Bar"}
+zenClass MixinFooBar {
+    // creates a method to expose a private field
+    function getPrivateField() as Type {
+        return this0.privateField;
+    }
+}
+```
+
+```zenscript
+#loader crafttweaker
+import native.foo.Bar;
+
+val bar as Bar = ...;
+// call the method
+bar.getPrivateField();
+```
+
 ## More examples
 
 You can view more examples in [this PR](https://github.com/Krutoy242/Enigmatica2Expert-Extended/pull/407).
