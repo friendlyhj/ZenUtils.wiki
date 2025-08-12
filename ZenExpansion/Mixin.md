@@ -120,7 +120,7 @@ zenClass MixinFooBar {
     static privateStaticField as Type;
 
     // creates a method to expose a private static field
-    // this0 doesn't handle static methods, we have to shadow them
+    // this0 doesn't handle static members, we have to shadow them
     #mixin Static
     function getPrivateStaticField() as Type {
         return privateStaticField;
