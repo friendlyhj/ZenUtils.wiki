@@ -140,6 +140,60 @@ barObj.getPrivateField();
 Bar.getPrivateStaticField();
 ```
 
+## Mixin Extras Support
+
+@since 1.26.0
+
+[MixinExtras](https://github.com/LlamaLad7/MixinExtras/wiki) is an extension of mixin. Mixinzs supports its injectors and sugars, but expressions not.
+
+### WrapOperation
+
+`Operation` is required in WrapOperation hooks. Use `mixin.Operation` to import them. Similar with CallbackInfoReturnable, its `call` method accepts `java.lang.Object...` and returns `java.lang.Object` due to the missing support of generic type of zs.
+
+### Parameter Annotations
+
+`@Local` `@Sugar` and `@Cancellable` are annotations at parameter. We still write a mixin preprocessor at the function declaration to handle them.
+
+Besides the annotation content, we also need a `parameter` arg to define which parameter annotated. 0 for the first parameter, 1 for the second one, -1 for the last one, -2 for the penultimate one, and so on. The argument can be omitted, the default value is -1(the last one).
+
+About LocalRef, it isn't exposed to zs. An 1-length array simulates it instead. If a LocalRef is needed, add `ref: true` to the annotation body, and set the type of the parameter to an array.
+
+* `ref.get()` -> `array[0]`
+* `ref.set(x)` -> `array[0] = x`
+
+```zenscript
+#mixin Mixin
+#{targets: "forestry.core.ModuleFluids"}
+zenClass MixinModuleFluids {
+    #mixin WrapOperation
+    #{
+    #   method: "doInit",
+    #   at: {
+    #       value: "INVOKE",
+    #       target: "Lforestry/api/recipes/ISqueezerManager;addContainerRecipe(ILnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;F)V",
+    #       ordinal: 0
+    #   }
+    #}
+    #mixin Local {parameter: -1, ref: true}
+    // -1 is the default value, define explicitly for clarification
+    // `ref: true` to use LocalRef, and the parameter type is array
+    function removeRecipe(
+        manager as ISqueezerManager,
+        timePerItem as int,
+        emptyContainer as ItemStack,
+        remnants as ItemStack,
+        chance as float,
+        operation as mixin.Operation,
+        itemRegistryCore as ItemRegistryCore[]
+    ) as void {
+        operation.call(manager, timePerItem, emptyContainer, remnants, chance);
+        print(toString(itemRegistryCore[0]));
+    }
+}
+```
+
+Note: zs compiler doesn't keep parameter name, `@Local` implicit lookup may fail. If problem occurred, set one of `ordinal`, `index` and `name` to enable its explicit mode.
+
 ## More examples
 
 You can view more examples in [this PR](https://github.com/Krutoy242/Enigmatica2Expert-Extended/pull/407).
