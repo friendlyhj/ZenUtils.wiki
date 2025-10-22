@@ -152,7 +152,7 @@ Bar.getPrivateStaticField();
 
 ### Parameter Annotations
 
-`@Local` `@Sugar` and `@Cancellable` are annotations at parameter. We still write a mixin preprocessor at the function declaration to handle them.
+`@Local` `@Share` and `@Cancellable` are annotations at parameter. We still write a mixin preprocessor at the function declaration to handle them.
 
 Besides the annotation content, we also need a `parameter` arg to define which parameter annotated. 0 for the first parameter, 1 for the second one, -1 for the last one, -2 for the penultimate one, and so on. The argument can be omitted, the default value is -1(the last one).
 
