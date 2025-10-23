@@ -177,17 +177,19 @@ zenClass MixinModuleFluids {
     #mixin Local {parameter: -1, ref: true}
     // -1 is the default value, define explicitly for clarification
     // `ref: true` to use LocalRef, and the parameter type is array
+    // annotate `@Local` the last parameter 
     function removeRecipe(
         manager as ISqueezerManager,
         timePerItem as int,
         emptyContainer as ItemStack,
         remnants as ItemStack,
         chance as float,
-        operation as mixin.Operation,
-        itemRegistryCore as ItemRegistryCore[]
+        operation as mixin.Operation, // required for WrapOperation
+        itemRegistryCore as ItemRegistryCore[] // the local variable capture, `LocalRef<ItemRegistryCore>` in java, but array instead in zs
     ) as void {
         operation.call(manager, timePerItem, emptyContainer, remnants, chance);
-        print(toString(itemRegistryCore[0]));
+        print(toString(itemRegistryCore[0])); // gets and prints the local variable
+        itemRegistryCore[0] = null; // sets the local variable
     }
 }
 ```
