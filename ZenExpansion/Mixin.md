@@ -144,7 +144,7 @@ Bar.getPrivateStaticField();
 
 @since 1.26.0
 
-[MixinExtras](https://github.com/LlamaLad7/MixinExtras/wiki) is an extension of mixin. Mixinzs supports its injectors and sugars, but expressions not.
+[MixinExtras](https://github.com/LlamaLad7/MixinExtras/wiki) is an extension of mixin.
 
 ### WrapOperation
 
