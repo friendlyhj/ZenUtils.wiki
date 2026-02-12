@@ -26,9 +26,7 @@ The conversion also be applied as caster, so `as XXX` is available, and conversi
 
 ## Method remap
 
-It is widely known that Minecraft is a commercial game, its code is obfuscated. MCP provides a mapping between obfuscated and human-readable names to ease the development of mods. ZenUtils downloads MCP version `stable-39` to remap methods. Then MCP names are available in zenscript, ZenUtils translates them to mc obfuscated names to access mc methods.
-
-Downloading may take a little while. By default, downloading will start and blocks the game loading until finished when you use native method by the first time. If you are certain you will use native methods, you can add `#download_reobf_mapping` preprocessor to start to download asynchronously when preinit.
+It is widely known that Minecraft is a commercial game, its code is obfuscated. MCP provides a mapping between obfuscated and human-readable names to ease the development of mods. ZenUtils bundles MCP version `stable-39` to remap methods. Then MCP names are available in zenscript, ZenUtils translates them to mc obfuscated names to access mc methods.
 
 ## Getter/Setter method
 
