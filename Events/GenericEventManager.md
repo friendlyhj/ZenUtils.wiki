@@ -6,7 +6,7 @@ GenericEventManager is an expansion of CraftTweaker event manager, adds a method
 
 ## Usage
 
-`events.register(IEventHandler<T> eventHandler, @Optional EventPriority priority, @Optional bool receiveCanceled)`
+`events.register(IEventHandler<T> eventHandler, @Optional EventPriority priority, @Optional bool receiveCanceled, @Optional int busID)`
 
 ## Example
 
@@ -40,6 +40,12 @@ Package: `mods.zenutils.EventPriority`
 * `normal` (default)
 * `low`
 * `lowest`
+
+## Bus ID
+
+Describes which bus should be subscribed. The default value is 0 for the main event bus.
+
+Terrain gen bus is 1. Ore gen bus is 2.
 
 ## Note
 
