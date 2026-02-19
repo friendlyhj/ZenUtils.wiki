@@ -108,7 +108,7 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
 A custom zenClass can inherits other native classes or interfaces. By it, you can:
 
 * Skip ContentTweaker and Create a custom block/item by extending minecraft `Block` `Item` class. (but need register it and its model manually)
-* Create custom impls for other's mods API
+* Create custom impls for other mods API
 * With Mixin, make an existed class to inherit other classes.
 
 Basically, add `extends ClassA, ClassB, ClassC, ...` after zenClass declaration. `ClassA` can be class or interface, while `ClassB` and `ClassC` must be interface. These classes should be native ones, extending another zenClass is not supported yet.
