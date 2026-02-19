@@ -101,6 +101,89 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
 });
 ```
 
+## Class Inheriting
+
+@since 1.21.0
+
+A custom zenClass can inherits other native classes or interfaces. By it, you can:
+
+* Skip ContentTweaker and Create a custom block/item by extending minecraft `Block` `Item` class. (but need register it and its model manually)
+* Create custom impls for other's mods API
+* With Mixin, make an existed class to inherit other classes.
+
+Basically, add `extends ClassA, ClassB, ClassC, ...` after zenClass declaration. `ClassA` can be class or interface, while `ClassB` and `ClassC` must be interface. These classes should be native ones, extending another zenClass is not supported yet.
+
+If `ClassA` is class, then the class is the parent of the zenClass. `super` keyword is used to call members and constructors of the parent class. In class body, you can write method override. However, MCP remap is not implemented for it currently, you have to write srg name. (`func_123456_a`)
+
+A example to add a new crop:
+
+```zenscript
+#loader preinit
+import native.net.minecraft.init.Blocks;
+import native.net.minecraft.block.Block;
+import native.net.minecraft.block.BlockCrops;
+import native.net.minecraft.util.ResourceLocation;
+import native.net.minecraft.world.World;
+import native.net.minecraft.item.Item;
+import native.net.minecraft.util.math.BlockPos;
+import native.net.minecraft.block.state.IBlockState;
+import native.net.minecraft.item.ItemSeeds;
+import native.java.util.Random;
+import native.net.minecraftforge.event.RegistryEvent;
+
+zenClass CrystalAlga extends BlockCrops {
+    zenConstructor() {
+        super(); // in constructor, call the parent's constructor is required, even zero argument.
+    }
+
+    // canUseBonemeal
+    // the function name must be srg, you'd better write mcp name as comment to improve readability
+    function func_180670_a(world as World, rand as Random, pos as BlockPos, state as IBlockState) as bool {
+        return false;
+    }
+
+    // getSeed
+    function func_149866_i() as Item {
+        return itemUtils.getItem("contenttweaker:crystal_alga_seeds").definition.native;
+    }
+
+    // getCrop
+    function func_149865_P() as Item {
+        return itemUtils.getItem("contenttweaker:crystal_alga").definition.native;
+    }
+}
+
+// create the custom crop and its seed
+static crops as Block = CrystalAlga().setRegistryName("contenttweaker", "crystal_alga_crops");
+static seeds as Item = ItemSeeds(crops, Blocks.FARMLAND).setTranslationKey("contenttweaker.crystal_alga_seeds").setRegistryName("contenttweaker", "crystal_alga_seeds");
+
+// and register them
+events.register(function(event as RegistryEvent.Register) {
+    val registryName = event.name.toString();
+    if (registryName == "minecraft:blocks") {
+        event.registry.register(crops);
+    } else if (registryName == "minecraft:items") {
+        event.registry.register(seeds);
+    }
+});
+```
+
+```zenscript
+#loader preinit
+#priority -1
+#sideonly client
+
+import native.net.minecraft.client.renderer.block.model.ModelResourceLocation;
+import native.net.minecraftforge.client.model.ModelLoader;
+import native.net.minecraftforge.client.event.ModelRegistryEvent;
+import scripts.preinit.crops.seeds;
+
+// in client only script, register the model of seeds item
+events.register(function(event as ModelRegistryEvent) {
+    ModelLoader.setCustomModelResourceLocation(seeds, 0, ModelResourceLocation(seeds.registryName, "inventory"));
+});
+```
+
 ## Sensitive Operations Blacklist
 
 Not all native codes are exposed to zenscript, sensitive operations are blacklisted from being called or referenced.
