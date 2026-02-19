@@ -198,4 +198,4 @@ Note: zs compiler doesn't keep parameter name, `@Local` implicit lookup may fail
 
 ## More examples
 
-You can view more examples in [this PR](https://github.com/Krutoy242/Enigmatica2Expert-Extended/pull/407).
+You can view more examples in [E2EE modpack](https://github.com/Krutoy242/Enigmatica2Expert-Extended/tree/master/scripts/mixin).
