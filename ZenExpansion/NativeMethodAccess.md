@@ -105,7 +105,7 @@ events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
 
 @since 1.21.0
 
-A custom zenClass can inherits other native classes or interfaces. By it, you can:
+A custom zenClass can inherit other native classes or interfaces. By it, you can:
 
 * Skip ContentTweaker and Create a custom block/item by extending minecraft `Block` `Item` class. (but need register it and its model manually)
 * Create custom impls for other mods API
