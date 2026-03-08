@@ -8,6 +8,8 @@ GenericEventManager is an expansion of CraftTweaker event manager, adds a method
 
 `events.register(IEventHandler<T> eventHandler, @Optional EventPriority priority, @Optional bool receiveCanceled, @Optional int busID)`
 
+* `<T>` can be event provided by zenscript api and *[native from forge or other mods](https://github.com/friendlyhj/ZenUtils/wiki/NativeMethodAccess)*.
+
 ## Example
 
 ```zenscript
