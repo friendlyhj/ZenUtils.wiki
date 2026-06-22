@@ -58,7 +58,7 @@ zenClass MixinTilePlugBase {
 }
 ```
 
-If the type of annotation field is Enum, input the name string of the enum. `by = By.AFTER` in java to `by: "AFTER"` in zs.
+If the type of annotation field is Enum, input the name string of the enum. `shift = Shift.AFTER` in java to `shift: "AFTER"` in zs.
 
 If the type of annotation field is Class, input the internal name string of it. The input is passed to `Type.getType` of asm.
 
