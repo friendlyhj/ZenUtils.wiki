@@ -6,6 +6,8 @@
 
 The feature is disabled by default. You should enable it in config first.
 
+The zenutils mixin can only modify classes from mods; it cannot modify the vanilla ones because they have already been loaded before zenutils is loaded.
+
 ## Create a mixin script
 
 All mixin scripts are loaded by loader `mixin`. (i.e. `#loader mixin`) They are not reloadable certainly. Mixin relies a class and annotations. So we need to write zenClass and annotation mechanism. ZenUtils adds a preprocessor to resolve annotation.
