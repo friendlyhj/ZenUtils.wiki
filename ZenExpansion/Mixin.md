@@ -73,7 +73,7 @@ If the type of annotation field is Class, input the descriptor string of it. The
 | double   | `D`           |
 | char     | `C`           |
 | objects  | the full qualified name of class, but with replace `.` by `/`, plus the `L` prefix and the `;` suffix |
-| array    | the descriptor of its compound type, plus `[` prefix |
+| array    | the descriptor of its component type, plus `[` prefix |
 
 ## Static functions
 
