@@ -58,6 +58,22 @@ zenClass MixinTilePlugBase {
 }
 ```
 
+If the type of annotation field is Enum, input the name string of the enum. `by = By.AFTER` in java to `by: "AFTER"` in zs.
+
+If the type of annotation field is Class, input the internal name string of it. The input is passed to `Type.getType` of asm.
+
+| Class    | Internal Name |
+| -----    | ------------- |
+| int      | `I`           |
+| long     | `J`           |
+| boolean  | `Z`           |
+| byte     | `B`           |
+| short    | `S`           |
+| float    | `F`           |
+| double   | `D`           |
+| char     | `C`           |
+| objects  | the full qualified name of class, but with replace `.` by `/`, plus the `L` prefix and the `;` suffix |
+
 ## Static functions
 
 Some functions are required to be static by mixin. But zenscript doesn't allow static functions in zenClass. Add `#mixin Static` to mark the function is static.
