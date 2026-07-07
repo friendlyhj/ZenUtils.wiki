@@ -10,16 +10,16 @@ It might be required to import the class to avoid errors.
 
 ## ZenGetters
 
-| Name       | Type       |
-|------------|------------|
-| parentID   | int        |
-| data       | IData      |
-| title      | String     |
-| id         | int        |
-| icon       | IItemStack |
-| codeString | String     |
-| type       | String     |
-| tags       | String[]   |
+| Name       | Type               |
+|------------|--------------------|
+| parentID   | int                |
+| data       | IData              |
+| titleText  | ITextComponent     |
+| id         | int                |
+| icon       | IItemStack         |
+| codeString | String             |
+| type       | String             |
+| tags       | String[]           |
 
 ## ZenMethod
 
