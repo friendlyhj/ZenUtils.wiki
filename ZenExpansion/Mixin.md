@@ -6,7 +6,22 @@
 
 The feature is disabled by default. You should enable it in config first.
 
-The zenutils mixin can only modify classes from mods; it cannot modify the vanilla ones because they have already been loaded before zenutils is loaded.
+~~The zenutils mixin can only modify classes from mods; it cannot modify the vanilla ones because they have already been loaded before zenutils is loaded.~~
+
+Since 1.28.0, vanilla classes can be modified. Classes loaded very early (other coremods and mixins etc.) can be not modified. Mixin scripts are loaded early, so they should not load minecraft and forge classes, importing and referring in mixin classes are fine, but do not execute code at top level.
+
+```zenscript
+#loader mixin
+import net.minecraft.item.Items; // fine
+
+zenClass MixinClass {
+    function foo() as void {
+        print(Items.APPLE.registryName); // fine
+    }
+}
+
+print(Items.APPLE.registryName); // not allowed at top level
+```
 
 ## Create a mixin script
 
@@ -107,7 +122,7 @@ zenClass MixinTileEntitySilo {
 
 ## Remap
 
-In modpack environment, the game always be obfuscated. Mixin remap system is unnecessary. ZenUtils hardcodes mixin annotation to `remap=false`. So srg names are required to mixin inject points, mcp names are not allowed. But you still can use mcp name in function body to call mc code.
+In modpack environment, the game always be obfuscated. Mixin remap system is unnecessary. ZenUtils hardcodes mixin annotation to `remap=false`. So srg names (for example, `net.minecraft.entity.EntityLivingBase` + `func_70097_a`) are required to mixin inject points, pure mcp names are not allowed. But you still can use mcp name in function body to call mc code.
 
 ## Allowed types
 
