@@ -12,7 +12,7 @@ Since 1.28.0, vanilla classes can be modified. Classes loaded very early (other 
 
 ```zenscript
 #loader mixin
-import net.minecraft.item.Items; // fine
+import net.minecraft.init.Items; // fine
 
 zenClass MixinClass {
     function foo() as void {
