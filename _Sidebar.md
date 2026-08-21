@@ -15,6 +15,7 @@
 * [Array and List Operations](https://github.com/friendlyhj/ZenUtils/wiki/ArrayAndListOperations)
 * [Native Method Access](https://github.com/friendlyhj/ZenUtils/wiki/NativeMethodAccess)
 * [Mixin](https://github.com/friendlyhj/ZenUtils/wiki/Mixin)
+* [CrT Configs](https://github.com/friendlyhj/ZenUtils/wiki/CTConfig)
 
 ## ZenExpansions
 
