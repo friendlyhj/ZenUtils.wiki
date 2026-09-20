@@ -6,6 +6,8 @@
 
 The feature is disabled by default. You should enable it in config first.
 
+Alternative Guide: [Nischhelm's tutorial](https://gist.github.com/Nischhelm/efacf5e2230f9ecdae2a269fb5c3929e)
+
 ~~The zenutils mixin can only modify classes from mods; it cannot modify the vanilla ones because they have already been loaded before zenutils is loaded.~~
 
 Since 1.28.0, vanilla classes can be modified. Classes loaded very early (other coremods and mixins etc.) can not be modified. Mixin scripts are loaded early, so they should not load minecraft and forge classes, importing and referring in mixin classes are fine, but do not execute code at top level.
