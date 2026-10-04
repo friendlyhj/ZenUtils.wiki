@@ -134,6 +134,47 @@ In mixin scripts, only native types are allowed, because mixin scripts are loade
 
 In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to target class. In zenscript, if there is only one target class, you can just call `this0` variable, it is already casted to target class. You can also use it to call functions and fields of the super class, including private and protected members!
 
+## Floating number notice
+
+`float` and `double` are floating number with different accuracy. When you're injecting floating number constant operands, it is noticeable that Java compiler would pre-evaluate constant float expression.
+
+```java
+double d1 = (double) 0.15f;
+double d2 = 0.15d;
+d1 != d2; // different accuracy, they are unequal
+
+// a method receives **double**
+void foo(double d);
+
+// ldc 0.15d, {doubleValue: 0.15} to match it
+foo(0.15);
+
+// ldc 0.15000000596046448d
+// 0.15 -> 0.15000000596046448f (round to float) -> 0.15000000596046448d (exact widen)
+// {doubleValue: 0.15000000596046448} to match it
+foo(0.15f);
+
+// ldc 0.0072992700729927005
+// java compiler evaluate the constant expression first
+// there is no 1, 137 or division in bytecode.
+foo(1.0 / 137.0);
+```
+
+So when you inject a floating number constant, you have to check it is float or double. Even you see `0.15f` in sources, if it is passed to a method receives double, it is double, actually. ~~You should input exact value.~~
+
+Since 1.28.7, you can input constant expression string with java snippet in mixin annotations. The expression can contain type-cast, integer, floating, f/F, d/D, l/L, + - * / %, () brackets, but bitwise operators are not.
+
+```zenscript
+// for the foo(0.15f) above
+#{doubleValue: 0.15000000596046448} // old way
+#{doubleValue: "0.15f"} // new way, it is a string
+// to reiterate, 0.15f is double in this context, floatValue: xxx never work
+
+// for the foo(1.0 / 137.0) above
+#{doubleValue: "1.0 / 137.0"} // input the expression
+```
+
+
 ## Mixin config
 
 Where is the mixin config json? No, zenutils loads mixin classes dynamically. You needn't define mixin class name in mixin config. If the target class is client only, add `#sideonly client` preprocessor to make the mixin script is only loaded on client.
