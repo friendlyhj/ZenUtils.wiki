@@ -168,7 +168,7 @@ Since 1.28.7, you can input constant expression string with java snippet in mixi
 // for the foo(0.15f) above
 #{doubleValue: 0.15000000596046448} // old way
 #{doubleValue: "0.15f"} // new way, it is a string
-// to reiterate, 0.15f is double in this context, floatValue: xxx never work
+// to reiterate, 0.15f is double in this context, floatValue: xxx never works
 
 // for the foo(1.0 / 137.0) above
 #{doubleValue: "1.0 / 137.0"} // input the expression
