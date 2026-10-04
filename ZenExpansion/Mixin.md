@@ -136,7 +136,7 @@ In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to 
 
 ## Floating number notice
 
-`float` and `double` are floating numbers with different accuracy. When you're injecting floating number constant operands, it is noticeable that Java compiler would pre-evaluate constant float expressions.
+`float` and `double` are floating numbers with different accuracy. When you're injecting floating number constant operands, it is noticeable that Java compiler would pre-evaluate constant floating expressions.
 
 ```java
 double d1 = (double) 0.15f;
@@ -155,7 +155,7 @@ foo(0.15);
 foo(0.15f);
 
 // ldc 0.0072992700729927005
-// java compiler evaluate the constant expression first
+// java compiler evaluates the constant expression first
 // there is no 1, 137 or division in bytecode.
 foo(1.0 / 137.0);
 ```
