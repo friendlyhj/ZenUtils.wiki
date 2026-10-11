@@ -184,6 +184,13 @@ events.register(function(event as ModelRegistryEvent) {
 });
 ```
 
+## Private member access
+
+Private members are not accessible. Access Transformer or Mixin widen their accessibility.
+
+* For vanilla classes, apply custom access transformers in zenutils config.
+* For mod classes, add [Mixin accessor methods](https://github.com/friendlyhj/ZenUtils/wiki/Mixin#private-member-access).
+
 ## Sensitive Operations Blacklist
 
 Not all native codes are exposed to zenscript, sensitive operations are blacklisted from being called or referenced.
