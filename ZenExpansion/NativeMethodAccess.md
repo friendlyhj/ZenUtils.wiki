@@ -209,7 +209,7 @@ It includes:
 
 @since 1.22.4
 
-`java.lang.Class` is the core of Java Reflection API, it should be forbidden generally speaking. However, many mod codes also use it. In order to call these codes, ZenUtils allows to access it with any reflection permission denied.
+`java.lang.Class` is the core of Java Reflection API, it should be forbidden generally speaking. However, many mod codes also use it as type token. In order to call these codes, ZenUtils allows to access it with any reflection permission denied.
 
 ```zenscript
 import native.java.lang.Class; // import
