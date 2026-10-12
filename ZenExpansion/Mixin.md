@@ -2,7 +2,7 @@
 
 @since 1.20.0
 
-[Mixin](https://github.com/SpongePowered/Mixin) is a framework to hook into runtime class loading to modify java code. ZenUtils allows to use mixin by zenscript.
+[Mixin](https://github.com/SpongePowered/Mixin) is a framework to hook into runtime class loading to modify java code. ZenUtils allows using mixin by zenscript.
 
 The feature is disabled by default. You should enable it in config first.
 
@@ -27,7 +27,7 @@ print(Items.APPLE.registryName); // not allowed at top level
 
 ## Create a mixin script
 
-All mixin scripts are loaded by loader `mixin`. (i.e. `#loader mixin`) They are not reloadable certainly. Mixin relies a class and annotations. So we need to write zenClass and annotation mechanism. ZenUtils adds a preprocessor to resolve annotation.
+All mixin scripts are loaded by loader `mixin`. (i.e. `#loader mixin`) They are not reloadable, certainly. Mixin relies on a class and annotations. So we need to write zenClass and annotation mechanism. ZenUtils adds a preprocessor to resolve annotation.
 
 Example:
 
@@ -124,7 +124,7 @@ zenClass MixinTileEntitySilo {
 
 ## Remap
 
-In modpack environment, the game always be obfuscated. Mixin remap system is unnecessary. ZenUtils hardcodes mixin annotation to `remap=false`. So srg names (for example, `net.minecraft.entity.EntityLivingBase` + `func_70097_a`) are required to mixin inject points, pure mcp names are not allowed. But you still can use mcp name in function body to call mc code.
+The game is always obfuscated in modpack environment. Mixin remap system is unnecessary. ZenUtils hardcodes mixin annotation to `remap=false`. So srg names (for example, `net.minecraft.entity.EntityLivingBase` + `func_70097_a`) are required to mixin inject points, pure mcp names are not allowed. But you still can use mcp name in function body to call mc code.
 
 ## Allowed types
 
@@ -132,7 +132,7 @@ In mixin scripts, only native types are allowed, because mixin scripts are loade
 
 ## this0
 
-In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to target class. In zenscript, if there is only one target class, you can just call `this0` variable, it is already casted to target class. You can also use it to call functions and fields of the super class, including private and protected members!
+In mixin of java code, we use `((TargetClass) (Object) this)` to cast `this` to target class. In zenscript, if there is only one target class, you can just call `this0` variable, it is already cast to target class. You can also use it to call functions and fields of the super class, including private and protected members!
 
 ## Floating number notice
 
