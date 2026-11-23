@@ -115,7 +115,7 @@ Basically, add `extends ClassA, ClassB, ClassC, ...` after zenClass declaration.
 
 If `ClassA` is class, then the class is the parent of the zenClass. `super` keyword is used to call members and constructors of the parent class. In class body, you can write method override. However, MCP remap is not implemented for it currently, you have to write srg name. (`func_123456_a`)
 
-A example to add a new crop:
+An example to add a new crop:
 
 ```zenscript
 #loader preinit
